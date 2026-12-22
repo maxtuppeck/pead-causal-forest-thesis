@@ -1,0 +1,184 @@
+A  PIPELINE CHECKS
+  full          n 406,407 | folds per firm max 1 | top firm share of sum D_res^2 0.0011 (permno 49373), top 10 firms 0.0069 | top 100 obs 0.0032 | max |D_res| 11.19 | top 100 obs share of |D*Y| 0.0038
+  pre           n 363,455 | folds per firm max 1 | top firm share of sum D_res^2 0.0011 (permno 49373), top 10 firms 0.0070 | top 100 obs 0.0035 | max |D_res| 11.07 | top 100 obs share of |D*Y| 0.0044
+  post          n 42,952 | folds per firm max 1 | top firm share of sum D_res^2 0.0027 (permno 84588), top 10 firms 0.0121 | top 100 obs 0.0205 | max |D_res| 10.36 | top 100 obs share of |D*Y| 0.0271
+  market_model  n 406,407 | folds per firm max 1 | top firm share of sum D_res^2 0.0011 (permno 49373), top 10 firms 0.0069 | top 100 obs 0.0032 | max |D_res| 11.13 | top 100 obs share of |D*Y| 0.0043
+  fold assignment forest vs 14_dml identical for 1.0000 of firms
+  OOB calibration full          slope 0.912 (t qtr 12.89, t 2way 12.77) | H0 slope = 1: t qtr -1.24
+  OOB calibration pre           slope 0.937 (t qtr 13.47, t 2way 13.33) | H0 slope = 1: t qtr -0.91
+  OOB calibration post          slope 0.348 (t qtr 1.55, t 2way 1.54) | H0 slope = 1: t qtr -2.91
+  OOB calibration market_model  slope 0.889 (t qtr 12.08, t 2way 12.04) | H0 slope = 1: t qtr -1.51
+
+B  BEST LINEAR PROJECTION ON THE LOG SCALE (pp per decile per SD)
+  full (n 406,407)
+    ATE       +0.3495  t firm +28.20  t quar +15.57  t twow +15.46
+    SIZE      -0.0402  t firm  -0.24  t quar  -0.19  t twow  -0.19
+    DOLVOL    -0.1962  t firm  -0.83  t quar  -0.70  t twow  -0.69
+    VOL       +0.0185  t firm  +0.45  t quar  +0.35  t twow  +0.35
+    TURNOVER  +0.0092  t firm  +0.10  t quar  +0.08  t twow  +0.08
+    ILLIQ     -0.0094  t firm  -0.13  t quar  -0.11  t twow  -0.11
+    BM        -0.0048  t firm  -0.26  t quar  -0.22  t twow  -0.22
+    ARBRISK   +0.0139  t firm  +0.55  t quar  +0.45  t twow  +0.45
+    BETA      -0.0509  t firm  -3.16  t quar  -2.39  t twow  -2.37
+    Holm-adjusted p (quarter): SIZE 1.000, DOLVOL 1.000, VOL 1.000, TURNOVER 1.000, ILLIQ 1.000, BM 1.000, ARBRISK 1.000, BETA 0.136
+    Holm-adjusted p (twoway): SIZE 1.000, DOLVOL 1.000, VOL 1.000, TURNOVER 1.000, ILLIQ 1.000, BM 1.000, ARBRISK 1.000, BETA 0.143
+    Wald block (size + liquidity, 5) : quarter chi2(5) =   114.2, p = 5.3e-23 | twoway chi2(5) =   114.6, p = 4.4e-23
+    Wald liquidity beyond size (4)   : quarter chi2(4) =     8.7, p = 0.068 | twoway chi2(4) =     8.6, p = 0.073
+    Wald BM, ARBRISK, BETA (3)       : quarter chi2(3) =     5.8, p = 0.12 | twoway chi2(3) =     5.7, p = 0.13
+    Wald all eight                   : quarter chi2(8) =   165.8, p = 9.7e-32 | twoway chi2(8) =   163.8, p = 2.5e-31
+  pre (n 363,455)
+    ATE       +0.3503  t firm +26.91  t quar +15.46  t twow +15.35
+    SIZE      -0.0296  t firm  -0.17  t quar  -0.15  t twow  -0.15
+    DOLVOL    -0.2545  t firm  -1.02  t quar  -0.98  t twow  -0.95
+    VOL       +0.0176  t firm  +0.39  t quar  +0.34  t twow  +0.34
+    TURNOVER  +0.0080  t firm  +0.08  t quar  +0.07  t twow  +0.07
+    ILLIQ     -0.0484  t firm  -0.64  t quar  -0.56  t twow  -0.54
+    BM        -0.0019  t firm  -0.09  t quar  -0.08  t twow  -0.08
+    ARBRISK   +0.0150  t firm  +0.56  t quar  +0.49  t twow  +0.49
+    BETA      -0.0539  t firm  -3.20  t quar  -2.43  t twow  -2.42
+    Holm-adjusted p (quarter): SIZE 1.000, DOLVOL 1.000, VOL 1.000, TURNOVER 1.000, ILLIQ 1.000, BM 1.000, ARBRISK 1.000, BETA 0.120
+    Holm-adjusted p (twoway): SIZE 1.000, DOLVOL 1.000, VOL 1.000, TURNOVER 1.000, ILLIQ 1.000, BM 1.000, ARBRISK 1.000, BETA 0.123
+    Wald block (size + liquidity, 5) : quarter chi2(5) =   147.5, p = 4.6e-30 | twoway chi2(5) =   147.1, p = 5.6e-30
+    Wald liquidity beyond size (4)   : quarter chi2(4) =    16.7, p = 0.0023 | twoway chi2(4) =    16.2, p = 0.0027
+    Wald BM, ARBRISK, BETA (3)       : quarter chi2(3) =     6.1, p = 0.11 | twoway chi2(3) =     6.1, p = 0.11
+    Wald all eight                   : quarter chi2(8) =   209.6, p = 5.9e-41 | twoway chi2(8) =   206.6, p = 2.6e-40
+  post (n 42,952)
+    ATE       +0.3145  t firm  +8.09  t quar  +3.95  t twow  +3.95
+    SIZE      -0.2133  t firm  -0.58  t quar  -0.43  t twow  -0.44
+    DOLVOL    -0.1956  t firm  -0.42  t quar  -0.32  t twow  -0.32
+    VOL       +0.0838  t firm  +0.95  t quar  +0.84  t twow  +0.82
+    TURNOVER  -0.0203  t firm  -0.12  t quar  -0.10  t twow  -0.10
+    ILLIQ     -0.1366  t firm  -0.51  t quar  -0.38  t twow  -0.38
+    BM        -0.0398  t firm  -0.68  t quar  -0.63  t twow  -0.64
+    ARBRISK   -0.0728  t firm  -0.88  t quar  -0.67  t twow  -0.67
+    BETA      +0.0271  t firm  +0.50  t quar  +0.33  t twow  +0.33
+    Holm-adjusted p (quarter): SIZE 1.000, DOLVOL 1.000, VOL 1.000, TURNOVER 1.000, ILLIQ 1.000, BM 1.000, ARBRISK 1.000, BETA 1.000
+    Holm-adjusted p (twoway): SIZE 1.000, DOLVOL 1.000, VOL 1.000, TURNOVER 1.000, ILLIQ 1.000, BM 1.000, ARBRISK 1.000, BETA 1.000
+    Wald block (size + liquidity, 5) : quarter chi2(5) =    31.4, p = 7.8e-06 | twoway chi2(5) =    35.3, p = 1.3e-06
+    Wald liquidity beyond size (4)   : quarter chi2(4) =     0.8, p = 0.94 | twoway chi2(4) =     0.8, p = 0.93
+    Wald BM, ARBRISK, BETA (3)       : quarter chi2(3) =     1.1, p = 0.79 | twoway chi2(3) =     1.1, p = 0.78
+    Wald all eight                   : quarter chi2(8) =    48.5, p = 7.8e-08 | twoway chi2(8) =    53.0, p = 1.1e-08
+  market_model (n 406,407)
+    ATE       +0.2336  t firm +18.59  t quar  +9.99  t twow  +9.97
+    SIZE      +0.1546  t firm  +0.88  t quar  +0.72  t twow  +0.70
+    DOLVOL    -0.4711  t firm  -1.90  t quar  -1.61  t twow  -1.58
+    VOL       +0.0402  t firm  +0.94  t quar  +0.76  t twow  +0.76
+    TURNOVER  +0.0581  t firm  +0.60  t quar  +0.48  t twow  +0.48
+    ILLIQ     -0.0217  t firm  -0.29  t quar  -0.24  t twow  -0.24
+    BM        -0.0152  t firm  -0.78  t quar  -0.73  t twow  -0.72
+    ARBRISK   -0.0013  t firm  -0.05  t quar  -0.04  t twow  -0.04
+    BETA      -0.0761  t firm  -4.59  t quar  -3.75  t twow  -3.72
+    Holm-adjusted p (quarter): SIZE 1.000, DOLVOL 0.752, VOL 1.000, TURNOVER 1.000, ILLIQ 1.000, BM 1.000, ARBRISK 1.000, BETA 0.001
+    Holm-adjusted p (twoway): SIZE 1.000, DOLVOL 0.801, VOL 1.000, TURNOVER 1.000, ILLIQ 1.000, BM 1.000, ARBRISK 1.000, BETA 0.002
+    Wald block (size + liquidity, 5) : quarter chi2(5) =   124.0, p = 4.4e-25 | twoway chi2(5) =   126.6, p = 1.2e-25
+    Wald liquidity beyond size (4)   : quarter chi2(4) =    25.5, p = 4e-05 | twoway chi2(4) =    25.2, p = 4.5e-05
+    Wald BM, ARBRISK, BETA (3)       : quarter chi2(3) =    14.5, p = 0.0023 | twoway chi2(3) =    14.3, p = 0.0026
+    Wald all eight                   : quarter chi2(8) =   166.4, p = 7.4e-32 | twoway chi2(8) =   167.2, p = 5.1e-32
+
+  Size/liquidity block, log scale: eigenvalues [4.36 0.51 0.1  0.03 0.  ]; PC1 explains 87.2%; loadings SIZE +0.44, DOLVOL +0.48, VOL +0.46, TURNOVER +0.40, ILLIQ -0.47
+  BLP with PC1 of the block, full:
+    ATE       +0.3486  t firm +28.31  t quar +15.46  t twow +15.36
+    PC1_SIZELIQ -0.1936  t firm -14.14  t quar -10.06  t twow -10.09
+    BM        +0.0021  t firm  +0.12  t quar  +0.11  t twow  +0.11
+    ARBRISK   +0.0247  t firm  +1.19  t quar  +0.89  t twow  +0.89
+    BETA      -0.0389  t firm  -2.59  t quar  -1.91  t twow  -1.91
+  BLP with PC1 of the block, pre:
+    ATE       +0.3493  t firm +27.01  t quar +15.34  t twow +15.24
+    PC1_SIZELIQ -0.2077  t firm -14.42  t quar -11.83  t twow -11.82
+    BM        +0.0045  t firm  +0.24  t quar  +0.21  t twow  +0.21
+    ARBRISK   +0.0191  t firm  +0.87  t quar  +0.70  t twow  +0.70
+    BETA      -0.0437  t firm  -2.78  t quar  -2.10  t twow  -2.10
+  BLP with PC1 of the block, post:
+    ATE       +0.3120  t firm  +8.08  t quar  +3.86  t twow  +3.86
+    PC1_SIZELIQ -0.1762  t firm  -3.85  t quar  -4.52  t twow  -4.54
+    BM        -0.0114  t firm  -0.20  t quar  -0.21  t twow  -0.21
+    ARBRISK   -0.0394  t firm  -0.62  t quar  -0.44  t twow  -0.44
+    BETA      +0.0586  t firm  +1.15  t quar  +0.77  t twow  +0.77
+  BLP with PC1 of the block, market_model:
+    ATE       +0.2324  t firm +18.64  t quar  +9.93  t twow  +9.92
+    PC1_SIZELIQ -0.2220  t firm -15.81  t quar -10.65  t twow -10.75
+    BM        -0.0156  t firm  -0.84  t quar  -0.78  t twow  -0.78
+    ARBRISK   -0.0033  t firm  -0.15  t quar  -0.12  t twow  -0.12
+    BETA      -0.0740  t firm  -4.81  t quar  -3.90  t twow  -3.89
+
+  Pearson correlation on the log scale:
+          SIZE  DOLVOL   VOL  TURNOVER  ILLIQ    BM  ARBRISK  BETA
+SIZE     +1.00   +0.93 +0.81     +0.53  -0.94 -0.42    -0.42 -0.02
+DOLVOL   +0.93   +1.00 +0.93     +0.79  -0.98 -0.39    -0.30 +0.14
+VOL      +0.81   +0.93 +1.00     +0.83  -0.88 -0.31    -0.13 +0.23
+TURNOVER +0.53   +0.79 +0.83     +1.00  -0.73 -0.26    +0.00 +0.36
+ILLIQ    -0.94   -0.98 -0.88     -0.73  +1.00 +0.39    +0.41 -0.09
+BM       -0.42   -0.39 -0.31     -0.26  +0.39 +1.00    +0.18 -0.03
+ARBRISK  -0.42   -0.30 -0.13     +0.00  +0.41 +0.18    +1.00 +0.26
+BETA     -0.02   +0.14 +0.23     +0.36  -0.09 -0.03    +0.26 +1.00
+  VIF log scale: SIZE 103.5, DOLVOL 221.2, VOL 9.8, TURNOVER 34.9, ILLIQ 34.6, BM 1.3, ARBRISK 2.0, BETA 1.3
+  VIF ranks:     SIZE 40.8, DOLVOL 119.4, VOL 10.2, TURNOVER 14.7, ILLIQ 53.1, BM 1.3, ARBRISK 3.1, BETA 1.3
+  VIF levels:    SIZE 2.6, DOLVOL 3.1, VOL 3.1, TURNOVER 1.6, ILLIQ 1.5, BM 1.3, ARBRISK 1.7, BETA 1.2
+  Scale sensitivity of the full-sample BLP (coef pp, t qtr):
+    levels SIZE -0.253(-10.3) DOLVOL +0.064(+2.5) VOL +0.040(+1.5) TURNOVER -0.039(-1.6) ILLIQ +0.000(+0.0) BM -0.017(-0.9) ARBRISK -0.005(-0.2) BETA -0.057(-2.7)
+    log    SIZE -0.040(-0.2) DOLVOL -0.196(-0.7) VOL +0.019(+0.4) TURNOVER +0.009(+0.1) ILLIQ -0.009(-0.1) BM -0.005(-0.2) ARBRISK +0.014(+0.5) BETA -0.051(-2.4)
+    ranks  SIZE -0.133(-1.2) DOLVOL -0.224(-1.4) VOL -0.012(-0.2) TURNOVER -0.028(-0.5) ILLIQ -0.199(-1.9) BM -0.002(-0.1) ARBRISK +0.054(+1.6) BETA -0.056(-2.9)
+
+C  WHAT THE FOREST ADDS TO A LINEAR PROJECTION
+  Var(OOB tau) explained by: SIZE alone 0.642 | PC1 block 0.716 | 8 features linear 0.737 | + squares 0.769 | + squares + pairwise interactions 0.783 | quartile dummies (additive) 0.792 | decile dummies (additive) 0.816 | decile dummies + pairwise linear interactions 0.832
+  Curvature full : SIZE -0.213 (t qtr -11.00), SIZE^2 +0.056 (t qtr +3.75)
+  Curvature pre  : SIZE -0.223 (t qtr -11.79), SIZE^2 +0.050 (t qtr +3.32)
+  Curvature post : SIZE -0.166 (t qtr -3.94), SIZE^2 +0.056 (t qtr +1.05)
+  Effect by SIZE decile (pp, SE qtr): D1 +0.64(0.06), D2 +0.66(0.05), D3 +0.53(0.05), D4 +0.51(0.04), D5 +0.39(0.04), D6 +0.29(0.04), D7 +0.22(0.05), D8 +0.10(0.04), D9 +0.05(0.04), D10 +0.13(0.04)
+  Forest tau by SIZE quartile (mean, share < 0.30 pp, share > 0): Q1 0.62, 0.04, 1.00; Q2 0.46, 0.13, 0.99; Q3 0.23, 0.71, 0.98; Q4 0.10, 0.97, 0.91
+  Lower mode (tau < 0.30 pp, 46.3% of obs): median SIZE 7.44 vs 4.49; median log ILLIQ -6.36 vs -0.99; median BETA 1.00 vs 0.87
+
+D  CONDITIONAL ON SIZE: DOUBLE SORTS (size tercile x feature tercile), orthogonal moment, pp
+  DOLVOL    S1: 0.72/0.62/0.45 T3-T1 -0.27 (t -3.8) | S2: 0.48/0.37/0.20 T3-T1 -0.28 (t -4.2) | S3: 0.14/0.05/0.13 T3-T1 -0.01 (t -0.2) || avg within-size T3-T1 -0.19 (t qtr -5.42, t 2way -5.34)
+  VOL       S1: 0.66/0.65/0.48 T3-T1 -0.17 (t -2.1) | S2: 0.44/0.38/0.24 T3-T1 -0.20 (t -2.6) | S3: 0.13/0.09/0.10 T3-T1 -0.02 (t -0.5) || avg within-size T3-T1 -0.13 (t qtr -3.02, t 2way -3.00)
+  TURNOVER  S1: 0.70/0.57/0.51 T3-T1 -0.19 (t -2.3) | S2: 0.45/0.35/0.25 T3-T1 -0.20 (t -2.7) | S3: 0.13/0.06/0.13 T3-T1 -0.00 (t -0.1) || avg within-size T3-T1 -0.13 (t qtr -3.09, t 2way -3.07)
+  ILLIQ     S1: 0.48/0.61/0.69 T3-T1 +0.21 (t +2.9) | S2: 0.22/0.38/0.47 T3-T1 +0.25 (t +4.0) | S3: 0.12/0.06/0.14 T3-T1 +0.02 (t +0.3) || avg within-size T3-T1 +0.16 (t qtr +4.59, t 2way +4.54)
+  BM        S1: 0.63/0.55/0.60 T3-T1 -0.03 (t -0.5) | S2: 0.30/0.39/0.38 T3-T1 +0.07 (t +1.2) | S3: 0.10/0.09/0.13 T3-T1 +0.03 (t +0.5) || avg within-size T3-T1 +0.02 (t qtr +0.61, t 2way +0.60)
+  ARBRISK   S1: 0.60/0.62/0.57 T3-T1 -0.03 (t -0.4) | S2: 0.38/0.37/0.31 T3-T1 -0.06 (t -0.8) | S3: 0.09/0.12/0.12 T3-T1 +0.03 (t +0.4) || avg within-size T3-T1 -0.02 (t qtr -0.41, t 2way -0.41)
+  BETA      S1: 0.72/0.58/0.47 T3-T1 -0.24 (t -3.3) | S2: 0.41/0.36/0.29 T3-T1 -0.12 (t -1.7) | S3: 0.13/0.09/0.10 T3-T1 -0.02 (t -0.4) || avg within-size T3-T1 -0.13 (t qtr -2.76, t 2way -2.75)
+
+E  REGIMES AND DECADES
+  SIZE      Q1-Q4 pre +0.570 post +0.417 | post - pre -0.154 (SE qtr 0.120, t -1.28, 95% CI [-0.39; +0.08])
+  DOLVOL    Q1-Q4 pre +0.596 post +0.402 | post - pre -0.194 (SE qtr 0.102, t -1.90, 95% CI [-0.39; +0.01])
+  VOL       Q1-Q4 pre +0.553 post +0.373 | post - pre -0.181 (SE qtr 0.120, t -1.50, 95% CI [-0.42; +0.06])
+  TURNOVER  Q1-Q4 pre +0.470 post +0.243 | post - pre -0.227 (SE qtr 0.203, t -1.12, 95% CI [-0.63; +0.17])
+  ILLIQ     Q1-Q4 pre -0.572 post -0.387 | post - pre +0.185 (SE qtr 0.101, t +1.82, 95% CI [-0.01; +0.38])
+  BM        Q1-Q4 pre -0.298 post -0.155 | post - pre +0.143 (SE qtr 0.149, t +0.95, 95% CI [-0.15; +0.44])
+  ARBRISK   Q1-Q4 pre -0.178 post -0.244 | post - pre -0.066 (SE qtr 0.186, t -0.36, 95% CI [-0.43; +0.30])
+  BETA      Q1-Q4 pre +0.195 post -0.090 | post - pre -0.285 (SE qtr 0.206, t -1.39, 95% CI [-0.69; +0.12])
+  BLP SIZE (log scale) pre -0.030 post -0.213, difference -0.184 (t qtr -0.35)
+  1974-1989: n 71,137 | theta +0.504 (t qtr 13.87) | SIZE Q1-Q4 +0.490 (t qtr 6.11) | mean tau 0.490
+  1990-2004: n 145,116 | theta +0.348 (t qtr 8.58) | SIZE Q1-Q4 +0.471 (t qtr 5.98) | mean tau 0.401
+  2005-2019: n 145,451 | theta +0.273 (t qtr 8.10) | SIZE Q1-Q4 +0.534 (t qtr 7.48) | mean tau 0.275
+  2020-2024: n 44,703 | theta +0.348 (t qtr 3.86) | SIZE Q1-Q4 +0.388 (t qtr 2.32) | mean tau 0.225
+
+F  SURPRISE MEASURES BY SIZE QUARTILE
+  Q1: Spearman(SUE_BT dec, EAR dec) 0.233 | sd EAR 10.52 pp | mean EAR D9-10 minus D1-2 +5.96 pp | share EAR decile >= 9 among SUE_BT D1-2 0.131
+  Q2: Spearman(SUE_BT dec, EAR dec) 0.184 | sd EAR 10.80 pp | mean EAR D9-10 minus D1-2 +3.91 pp | share EAR decile >= 9 among SUE_BT D1-2 0.130
+  Q3: Spearman(SUE_BT dec, EAR dec) 0.152 | sd EAR 8.53 pp | mean EAR D9-10 minus D1-2 +3.22 pp | share EAR decile >= 9 among SUE_BT D1-2 0.158
+  Q4: Spearman(SUE_BT dec, EAR dec) 0.116 | sd EAR 6.73 pp | mean EAR D9-10 minus D1-2 +2.07 pp | share EAR decile >= 9 among SUE_BT D1-2 0.133
+  SUE_BT_decile  by size quartile (pp): Q1 +0.623, Q2 +0.452, Q3 +0.225, Q4 +0.073 | Q1-Q4 +0.550 (t qtr 12.36)
+  EAR_decile     by size quartile (pp): Q1 -0.027, Q2 +0.362, Q3 +0.137, Q4 +0.124 | Q1-Q4 -0.151 (t qtr -2.78)
+  joint Q1: SUE_BT +0.636 (t qtr 17.04), EAR -0.119 (t qtr -2.75)
+  joint Q4: SUE_BT +0.065 (t qtr 2.63), EAR +0.117 (t qtr 3.29)
+
+G  OUTCOME DEFINITION
+  SIZE      Q1-Q4 market-adjusted +0.543 (t qtr 11.3) | market model +0.529 (t qtr 10.5)
+  DOLVOL    Q1-Q4 market-adjusted +0.548 (t qtr 11.5) | market model +0.598 (t qtr 11.6)
+  VOL       Q1-Q4 market-adjusted +0.484 (t qtr 10.0) | market model +0.554 (t qtr 10.6)
+  TURNOVER  Q1-Q4 market-adjusted +0.425 (t qtr 8.1) | market model +0.540 (t qtr 9.4)
+  ILLIQ     Q1-Q4 market-adjusted -0.531 (t qtr -11.4) | market model -0.552 (t qtr -11.2)
+  BM        Q1-Q4 market-adjusted -0.279 (t qtr -6.1) | market model -0.222 (t qtr -4.8)
+  ARBRISK   Q1-Q4 market-adjusted -0.209 (t qtr -3.8) | market model -0.094 (t qtr -1.8)
+  BETA      Q1-Q4 market-adjusted +0.161 (t qtr 2.9) | market model +0.288 (t qtr 5.8)
+  corr(tau market-adjusted, tau market model) = 0.941 (same rows: True)
+  gap CAR_adj - CAR_mm: mean +2.05 pp, Spearman with PASTRET +0.751, with SUE_BT decile +0.125
+  mean gap by SUE_BT decile (pp): D1 -0.74, D2 +0.32, D3 +1.08, D4 +1.64, D5 +2.16, D6 +2.32, D7 +2.48, D8 +3.01, D9 +3.68, D10 +4.57
+  mean PASTRET by SUE_BT decile (pp): D1 +4.0, D2 +7.6, D3 +10.3, D4 +12.2, D5 +13.7, D6 +14.6, D7 +14.9, D8 +16.7, D9 +19.9, D10 +23.6
+  theta on the residualized gap (Lasso): +0.157 pp (t qtr 11.84)
+
+H  WHERE THE DRIFT SITS (full CATE sample)
+  size Q1: median ME 31 (units of SIZE), share of aggregate ME 0.260%, median ILLIQ 2.309, median DOLVOL 34,684, mean tau 0.616 pp, share of sum tau 43.7%
+  size Q2: median ME 156 (units of SIZE), share of aggregate ME 1.302%, median ILLIQ 0.108, median DOLVOL 337,562, mean tau 0.460 pp, share of sum tau 32.7%
+  size Q3: median ME 673 (units of SIZE), share of aggregate ME 5.835%, median ILLIQ 0.007, median DOLVOL 3,111,231, mean tau 0.228 pp, share of sum tau 16.2%
+  size Q4: median ME 4,627 (units of SIZE), share of aggregate ME 92.604%, median ILLIQ 0.000, median DOLVOL 36,799,414, mean tau 0.104 pp, share of sum tau 7.4%

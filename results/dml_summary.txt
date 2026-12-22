@@ -1,0 +1,39 @@
+DML v2 | panel_final_v2.parquet | n = 482,971 | firms = 14,613 | folds by firm (K = 5)
+Common controls 104, surprise rows add 16 (H&S variables, V)
+
+SUE_BT_decile  Lasso  surprise  theta +0.00340 se 0.00012 t +29.47 R²(Y) 0.025 R²(D) 0.191 n 424,140
+SUE_decile     Lasso  surprise  theta +0.00406 se 0.00013 t +32.07 R²(Y) 0.025 R²(D) 0.199 n 474,186
+SUE_SD         Lasso  surprise  theta +0.00507 se 0.00020 t +25.58 R²(Y) 0.025 R²(D) 0.146 n 424,140
+EAR_decile     Lasso  surprise  theta +0.00138 se 0.00015 t  +9.31 R²(Y) 0.025 R²(D) 0.420 n 482,971
+PASTRET        Lasso  common    theta +0.00736 se 0.00129 t  +5.70 R²(Y) 0.021 R²(D) 0.614 n 482,971
+REPLAG         Lasso  common    theta -0.00006 se 0.00002 t  -2.49 R²(Y) 0.021 R²(D) 0.230 n 482,971
+SAMEFIS        Lasso  common    theta +0.00245 se 0.00066 t  +3.69 R²(Y) 0.021 R²(D) 0.041 n 482,971
+SIZE           Lasso  common    theta -0.00493 se 0.00038 t -12.80 R²(Y) 0.021 R²(D) 0.869 n 482,971
+BM             Lasso  common    theta +0.01706 se 0.00139 t +12.32 R²(Y) 0.021 R²(D) 0.814 n 472,415
+RUNUP          Lasso  common    theta -0.00263 se 0.00353 t  -0.74 R²(Y) 0.021 R²(D) 0.416 n 482,971
+VOL            Lasso  common    theta -0.00000 se 0.00000 t  -3.81 R²(Y) 0.021 R²(D) 0.423 n 478,854
+DOLVOL         Lasso  common    theta -0.00000 se 0.00000 t  -6.64 R²(Y) 0.021 R²(D) 0.527 n 478,537
+ILLIQ          Lasso  common    theta +0.00104 se 0.00007 t +14.37 R²(Y) 0.021 R²(D) 0.568 n 471,302
+TURNOVER       Lasso  common    theta -0.72754 se 0.07709 t  -9.44 R²(Y) 0.021 R²(D) 0.394 n 478,537
+LEV            Lasso  common    theta -0.01066 se 0.00227 t  -4.69 R²(Y) 0.021 R²(D) 0.467 n 455,074
+LOSS           Lasso  common    theta -0.00464 se 0.00120 t  -3.87 R²(Y) 0.021 R²(D) 0.606 n 482,686
+NRANK          Lasso  common    theta +0.00055 se 0.00011 t  +5.01 R²(Y) 0.021 R²(D) 0.147 n 482,971
+PRICE          Lasso  common    theta -0.00431 se 0.00040 t -10.79 R²(Y) 0.021 R²(D) 0.689 n 482,971
+SUE_BT_decile  RF     surprise  theta +0.00378 se 0.00012 t +31.80 R²(Y) 0.050 R²(D) 0.265 n 424,140
+SUE_decile     RF     surprise  theta +0.00455 se 0.00014 t +33.54 R²(Y) 0.050 R²(D) 0.324 n 474,186
+SUE_SD         RF     surprise  theta +0.00530 se 0.00020 t +25.85 R²(Y) 0.050 R²(D) 0.224 n 424,140
+EAR_decile     RF     surprise  theta +0.00127 se 0.00015 t  +8.68 R²(Y) 0.050 R²(D) 0.412 n 482,971
+PASTRET        RF     common    theta +0.00654 se 0.00133 t  +4.90 R²(Y) 0.048 R²(D) 0.683 n 482,971
+REPLAG         RF     common    theta -0.00008 se 0.00003 t  -3.12 R²(Y) 0.048 R²(D) 0.300 n 482,971
+SAMEFIS        RF     common    theta +0.00192 se 0.00068 t  +2.81 R²(Y) 0.048 R²(D) 0.109 n 482,971
+SIZE           RF     common    theta -0.00814 se 0.00150 t  -5.43 R²(Y) 0.048 R²(D) 0.988 n 482,971
+BM             RF     common    theta +0.01974 se 0.00182 t +10.85 R²(Y) 0.048 R²(D) 0.890 n 472,415
+RUNUP          RF     common    theta -0.02705 se 0.00347 t  -7.80 R²(Y) 0.048 R²(D) 0.397 n 482,971
+VOL            RF     common    theta +0.00000 se 0.00000 t  +0.06 R²(Y) 0.048 R²(D) 0.846 n 478,854
+DOLVOL         RF     common    theta -0.00000 se 0.00000 t  -1.26 R²(Y) 0.048 R²(D) 0.918 n 478,537
+ILLIQ          RF     common    theta +0.00068 se 0.00009 t  +7.60 R²(Y) 0.048 R²(D) 0.749 n 471,302
+TURNOVER       RF     common    theta -2.00053 se 0.25889 t  -7.73 R²(Y) 0.048 R²(D) 0.943 n 478,537
+LEV            RF     common    theta -0.02605 se 0.00527 t  -4.95 R²(Y) 0.048 R²(D) 0.888 n 455,074
+LOSS           RF     common    theta +0.00942 se 0.01886 t  +0.50 R²(Y) 0.048 R²(D) 0.998 n 482,686
+NRANK          RF     common    theta +0.00044 se 0.00012 t  +3.74 R²(Y) 0.048 R²(D) 0.255 n 482,971
+PRICE          RF     common    theta -0.00028 se 0.00086 t  -0.33 R²(Y) 0.048 R²(D) 0.926 n 482,971

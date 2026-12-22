@@ -1,0 +1,19 @@
+CALIBRATION RATIOS, TABLE 6.1 ON WITHIN-QUARTER QUARTILES, VOL UNIT (script 34_calibration_size_table)
+
+1  CALIBRATION: Y_res on mean(tau) x D_res and (tau - mean) x D_res; 1 = calibrated
+  OOB, full sample             mean prediction 0.352 pp | beta_1 0.998 (t 15.9; against 1: t quarter -0.03, two-way -0.03) | beta_2 0.912 (t 12.9; against 1: -1.24)
+  firm held-out                mean prediction 0.352 pp | beta_1 0.999 (t 15.9; against 1: t quarter -0.02, two-way -0.02) | beta_2 0.883 (t 12.2; against 1: -1.62)
+  OOB, post-March 2020 forest  mean prediction 0.306 pp | beta_1 1.017 (t 3.8; against 1: t quarter 0.06, two-way 0.06) | beta_2 0.348 (t 1.6; against 1: -2.91)
+
+2  TABLE 6.1 ON SIZE QUARTILES FORMED WITHIN EACH CALENDAR QUARTER
+  quartile | median ME USD m (all / 2015-24) | median DOLVOL USD/day (all / 2015-24) | mean tau pp | mean MV share | mean share of summed tau | n
+  Q1 | 32 / 104 | 43,093 / 296,893 | 0.592 | 0.55% | 42.3% | 101,671
+  Q2 | 154 / 626 | 430,211 / 4,183,180 | 0.414 | 2.28% | 28.7% | 101,577
+  Q3 | 596 / 2,509 | 3,096,382 / 21,032,973 | 0.257 | 8.27% | 18.0% | 101,527
+  Q4 | 4,278 / 14,831 | 27,195,099 / 131,169,632 | 0.144 | 88.91% | 11.0% | 101,632
+  smaller half: 70.9% of the summed estimate at 2.82% of market value
+  mean tau weighted by market value within quarter, averaged over quarters: 0.165 pp
+
+3  VOL UNIT CHECK (panel, all announcements with the inputs)
+  n 475,556 | median VOL 108,580,000 | median cshoq (m) 19.02 | median TURNOVER 0.0030
+  median of VOL / (cshoq x 1e6) / TURNOVER: 1,849.2 (about 21 if VOL is monthly volume in shares and TURNOVER a daily ratio)

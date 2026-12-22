@@ -1,0 +1,44 @@
+FIRM HOLD-OUT WITH THE FULL PIPELINE SEPARATED (script 35_v2_ind)
+n = 406,407 announcements, 12,340 firms, 5 outer firm folds as in 05_v2/06_v2
+Per outer fold: preprocessing, nuisance models and final stage on the four training folds only;
+training residuals by inner cross-fitting over those four folds, test residuals from nuisance models
+fitted on all four. Every prediction and every residual used for evaluation is out of sample by firm.
+Nuisance: outcome random forest (200 trees), treatment LassoCV with firm-grouped 5-fold CV; W with ff49 dummies
+Forest: 2000 trees per fold, honest, min_samples_leaf 50, min_samples_split 10, max_samples 0.45
+Still from the whole panel: winsorizing of CAR[2,61] (script 10) and the firm-to-fold mapping.
+Nuisance R2, mean over outer folds: inner (training residuals) Y 0.0484, D 0.2349; test Y 0.0512, D 0.2352
+Average effect on the test residuals: 0.346 pp per decile (t quarter 15.5, two-way 15.3)
+For comparison, 06_v2 residuals: 0.347 pp; corr of test residuals with 06_v2 residuals: Y 0.9967, D 0.9993
+Forest predictions incomplete: parametric models only.
+
+1  CALIBRATION ON THE TEST RESIDUALS: Y_res on D_res and D_res x (prediction - mean); slope 1 = calibrated
+   model                                       slope     t firm  t quarter   t twoway t halfyear     t year  t(=1) q  t(=1) 2w
+   SIZE linear + quadratic                     0.985       15.4       10.9       10.8       10.7        9.1    -0.16     -0.16
+   eight features linear                       0.957       17.2       11.5       11.4       11.3       10.5    -0.51     -0.51
+   block component + BM, ARBRISK, BETA         0.976       17.2       11.5       11.4       11.3       10.7    -0.28     -0.28
+   linear + squares + pairwise interactions    0.783       14.5       12.2       11.8       12.1       10.9    -3.38     -3.27
+   decile dummies per feature (additive)       0.806       17.2       12.3       12.2       11.7       11.0    -2.96     -2.94
+
+2  REALIZED EFFECT BY QUINTILE OF THE HELD-OUT PREDICTION, pp per decile, and R-loss gain over a constant
+   effect (x 1e6, SE clustered by quarter)
+   model                                           G1      G2      G3      G4      G5   G5-G1   t q  t 2w  R-loss gain    (SE)
+   SIZE linear + quadratic                     +0.096  +0.154  +0.345  +0.510  +0.651  +0.554  10.2  10.2        26.08    4.88
+   eight features linear                       +0.126  +0.123  +0.312  +0.515  +0.666  +0.540  10.7  10.7        27.35    4.97
+   block component + BM, ARBRISK, BETA         +0.105  +0.145  +0.321  +0.508  +0.659  +0.554  10.8  10.8        27.60    4.94
+   linear + squares + pairwise interactions    +0.138  +0.125  +0.297  +0.524  +0.663  +0.525  11.0  11.0        23.71    5.41
+   decile dummies per feature (additive)       +0.106  +0.177  +0.319  +0.482  +0.658  +0.552  11.6  11.5        24.69    5.27
+
+3  PAIRED R-LOSS DIFFERENCES (gain of the first over the second, x 1e6; SE clustered by quarter and two-way)
+   SIZE linear + quadratic vs constant: +26.08 (SE 4.88, t quarter 5.3, t two-way 5.3)
+   eight features linear vs constant: +27.35 (SE 4.97, t quarter 5.5, t two-way 5.5)
+   block component + BM, ARBRISK, BETA vs constant: +27.60 (SE 4.94, t quarter 5.6, t two-way 5.5)
+   linear + squares + pairwise interactions vs constant: +23.71 (SE 5.41, t quarter 4.4, t two-way 4.3)
+   decile dummies per feature (additive) vs constant: +24.69 (SE 5.27, t quarter 4.7, t two-way 4.6)
+
+4  COMPARISON WITH 26_v2/27_v2 (final stage held out, residuals of 06_v2 reused)
+   model                                      slope old slope new  G5-G1 old  G5-G1 new  gain old  gain new
+   SIZE linear + quadratic                        0.989     0.985     +0.554     +0.554     26.10     26.08
+   eight features linear                          0.960     0.957     +0.551     +0.540     27.13     27.35
+   block component + BM, ARBRISK, BETA            0.981     0.976     +0.555     +0.554     27.43     27.60
+   linear + squares + pairwise interactions       0.782     0.783     +0.531     +0.525     23.20     23.71
+   decile dummies per feature (additive)          0.797     0.806     +0.510     +0.552     23.47     24.69

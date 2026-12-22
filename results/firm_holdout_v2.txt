@@ -1,0 +1,14 @@
+FIRM HOLD-OUT CALIBRATION OF THE CAUSAL FOREST (script 26_v2)
+n = 406,407 announcements, 12,340 firms, 5 firm folds as in 05_v2/06_v2; 2000 trees per fold, honest, min_samples_leaf 50, max_samples 0.45
+Prediction for each announcement from a forest that saw none of the firm's announcements.
+
+mean 0.352 pp | sd 0.240 | share > 0 0.972 | corr with main forest (cate) 0.965 | with OOB (cate_oob) 0.968
+
+Calibration: Y_res on D_res and D_res x (prediction - mean); slope 1 = calibrated
+  prediction                          slope      t firm   t quarter    t twoway  t halfyear      t year  t(=1) qtr  t(=1) 2way
+  OOB, main forest (announcements)    0.912        17.6        12.9        12.8        12.8        12.0      -1.24       -1.23
+  firm held-out (this script)         0.883        16.9        12.2        12.1        11.8        11.2      -1.62       -1.60
+
+Realized effect by quintile of the firm held-out prediction, pp per decile (SE quarter)
+  G1 +0.103 (0.034) | G2 +0.170 (0.035) | G3 +0.303 (0.037) | G4 +0.520 (0.029) | G5 +0.660 (0.037)
+  G5 - G1 +0.557 (t quarter 11.3, t two-way 11.2)

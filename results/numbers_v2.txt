@@ -1,0 +1,75 @@
+1. CALIBRATION: Y_res on D_res and D_res x (tau - mean tau), forest residuals
+  in-sample tau   slope   4.076  t firm  69.29  t qtr  36.22  t 2way  34.94 | mean 0.366 pp (t 2way 11.61)
+  out-of-bag tau  slope   0.912  t firm  17.59  t qtr  12.89  t 2way  12.77 | mean 0.351 pp (t 2way 15.83)
+  corr(in-sample, out-of-bag) = 0.992
+  Sorted groups by OOB quintile (pp): group, mean OOB prediction, realized effect, SE (quarter)
+    G1  +0.048  +0.109  0.034
+    G2  +0.168  +0.136  0.033
+    G3  +0.337  +0.327  0.038
+    G4  +0.509  +0.510  0.031
+    G5  +0.698  +0.674  0.038
+  G5 - G1 realized +0.565 pp, t qtr 11.42, t firm 15.24, t 2way 11.39
+  tau: mean +0.352 pp, sd 0.241, share > 0 97.0%, share < 0 3.0%
+
+2. GROUP EFFECTS BY FEATURE QUARTILE, full sample (pp per decile)
+feature     Q1      Q2      Q3      Q4    Q1-Q4  t qtr  t firm  t 2way | forest Q1..Q4
+SIZE      +0.627 +0.466 +0.235 +0.084  +0.543  11.28  15.87  11.26 | +0.616 +0.460 +0.228 +0.104
+DOLVOL    +0.653 +0.452 +0.194 +0.105  +0.548  11.49  16.74  11.48 | +0.631 +0.460 +0.208 +0.109
+VOL       +0.613 +0.471 +0.179 +0.129  +0.484  10.02  15.11  10.02 | +0.611 +0.461 +0.209 +0.127
+TURNOVER  +0.593 +0.404 +0.224 +0.167  +0.425   8.07  12.44   8.04 | +0.581 +0.421 +0.241 +0.166
+ILLIQ     +0.097 +0.224 +0.455 +0.628  -0.531  -11.41  -16.14  -11.37 | +0.103 +0.222 +0.458 +0.625
+BM        +0.210 +0.338 +0.369 +0.489  -0.279  -6.12  -7.56  -6.04 | +0.225 +0.314 +0.383 +0.486
+ARBRISK   +0.226 +0.299 +0.439 +0.435  -0.209  -3.78  -5.58  -3.77 | +0.229 +0.313 +0.408 +0.458
+BETA      +0.454 +0.350 +0.280 +0.293  +0.161   2.91   4.35   2.88 | +0.444 +0.335 +0.310 +0.318
+
+3. EFFECT BY SUE_BT DECILE (forest mean and orthogonal moment), pp
+  D1  forest +0.348   moment +0.312 (SE qtr 0.066)
+  D2  forest +0.350   moment +0.395 (SE qtr 0.084)
+  D3  forest +0.353   moment +0.328 (SE qtr 0.098)
+  D4  forest +0.355   moment +0.334 (SE qtr 0.124)
+  D5  forest +0.355   moment +0.317 (SE qtr 0.138)
+  D6  forest +0.353   moment +0.297 (SE qtr 0.142)
+  D7  forest +0.349   moment +0.300 (SE qtr 0.130)
+  D8  forest +0.346   moment +0.230 (SE qtr 0.090)
+  D9  forest +0.352   moment +0.315 (SE qtr 0.072)
+  D10 forest +0.358   moment +0.448 (SE qtr 0.063)
+
+4. REGIMES (each regime with its own forest and residuals)
+  average effect pre 0.347 pp, post 0.312 pp, difference -0.035 pp (SE 0.041, 95% CI [-0.116, +0.045]) cluster = firm
+  average effect pre 0.347 pp, post 0.312 pp, difference -0.035 pp (SE 0.083, 95% CI [-0.198, +0.128]) cluster = quarter
+  average effect pre 0.347 pp, post 0.312 pp, difference -0.035 pp (SE 0.083, 95% CI [-0.198, +0.128]) cluster = twoway
+  pre: n = 363,455, quarters = 185, theta 0.347 pp, t firm 26.73, t qtr 14.96; mean tau +0.353 pp, share > 0 94.6%
+  post: n = 42,952, quarters = 20, theta 0.312 pp, t firm 7.95, t qtr 3.83; mean tau +0.306 pp, share > 0 99.0%
+  Pre-COVID  SIZE      Q1-Q4 +0.570  t firm 15.89  t qtr 12.09   (forest +0.534)
+  Pre-COVID  DOLVOL    Q1-Q4 +0.596  t firm 17.42  t qtr 13.48   (forest +0.560)
+  Pre-COVID  VOL       Q1-Q4 +0.553  t firm 16.79  t qtr 12.36   (forest +0.530)
+  Pre-COVID  TURNOVER  Q1-Q4 +0.470  t firm 13.31  t qtr 10.15   (forest +0.463)
+  Pre-COVID  ILLIQ     Q1-Q4 -0.572  t firm -16.68  t qtr -12.58   (forest -0.555)
+  Pre-COVID  BM        Q1-Q4 -0.298  t firm -7.63  t qtr -6.37   (forest -0.282)
+  Pre-COVID  ARBRISK   Q1-Q4 -0.178  t firm -4.50  t qtr -3.24   (forest -0.213)
+  Pre-COVID  BETA      Q1-Q4 +0.195  t firm  5.00  t qtr  3.45   (forest +0.156)
+  Post-COVID SIZE      Q1-Q4 +0.417  t firm  3.83  t qtr  3.80   (forest +0.381)
+  Post-COVID DOLVOL    Q1-Q4 +0.402  t firm  3.77  t qtr  4.37   (forest +0.378)
+  Post-COVID VOL       Q1-Q4 +0.373  t firm  3.38  t qtr  3.34   (forest +0.310)
+  Post-COVID TURNOVER  Q1-Q4 +0.243  t firm  1.97  t qtr  1.23   (forest +0.191)
+  Post-COVID ILLIQ     Q1-Q4 -0.387  t firm -3.62  t qtr -4.28   (forest -0.376)
+  Post-COVID BM        Q1-Q4 -0.155  t firm -1.36  t qtr -1.09   (forest -0.166)
+  Post-COVID ARBRISK   Q1-Q4 -0.244  t firm -2.06  t qtr -1.37   (forest -0.224)
+  Post-COVID BETA      Q1-Q4 -0.090  t firm -0.77  t qtr -0.45   (forest -0.037)
+
+Block component: PC1 share 0.872, loadings SIZE +0.44, DOLVOL +0.48, VOL +0.46, TURNOVER +0.40, ILLIQ -0.47
+  BLP-PC full  ATE      +0.349 pp  t firm +28.31  t qtr +15.46  t 2way +15.36
+  BLP-PC full  PC1      -0.194 pp  t firm -14.14  t qtr -10.06  t 2way -10.09
+  BLP-PC full  BM       +0.002 pp  t firm +0.12  t qtr +0.11  t 2way +0.11
+  BLP-PC full  ARBRISK  +0.025 pp  t firm +1.19  t qtr +0.89  t 2way +0.89
+  BLP-PC full  BETA     -0.039 pp  t firm -2.59  t qtr -1.91  t 2way -1.91
+  BLP-PC pre   ATE      +0.349 pp  t firm +27.01  t qtr +15.34  t 2way +15.24
+  BLP-PC pre   PC1      -0.208 pp  t firm -14.42  t qtr -11.83  t 2way -11.82
+  BLP-PC pre   BM       +0.004 pp  t firm +0.24  t qtr +0.21  t 2way +0.21
+  BLP-PC pre   ARBRISK  +0.019 pp  t firm +0.87  t qtr +0.70  t 2way +0.70
+  BLP-PC pre   BETA     -0.044 pp  t firm -2.78  t qtr -2.10  t 2way -2.10
+  BLP-PC post  ATE      +0.312 pp  t firm +8.08  t qtr +3.86  t 2way +3.86
+  BLP-PC post  PC1      -0.176 pp  t firm -3.85  t qtr -4.52  t 2way -4.54
+  BLP-PC post  BM       -0.011 pp  t firm -0.20  t qtr -0.21  t 2way -0.21
+  BLP-PC post  ARBRISK  -0.039 pp  t firm -0.62  t qtr -0.44  t 2way -0.44
+  BLP-PC post  BETA     +0.059 pp  t firm +1.15  t qtr +0.77  t 2way +0.77

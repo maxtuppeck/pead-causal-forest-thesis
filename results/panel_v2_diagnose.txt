@@ -1,0 +1,53 @@
+Script 13: event panels
+Last complete CAR[2,61] window: announcements before 2024-10-04
+
+Market-adjusted panel: 485,784 -> 482,971 announcements (2,813 with truncated window removed), 14,613 firms, 1974-02-01 to 2024-10-03
+  SUE            valid   474,186
+  SUE_SD         valid   424,140
+  SUE_BT         valid   424,140
+  SUE_decile     valid   474,186
+  SUE_BT_decile  valid   424,140
+  EAR_decile     valid   482,971
+
+SUE_BT old vs. new: Spearman 0.992, same decile 95.8%, n = 424,106
+  valid only new: 34 | valid only old: 6,254
+SUE decile old vs. new: same decile 93.8%
+
+Lagged controls: share missing before -> after, Spearman with SUE_BT before -> after
+  ABSACC         6.2% ->  10.8%   +0.044 -> +0.051
+  ACC           26.4% ->  29.9%   +0.056 -> -0.018
+  AEAVOL         1.9% ->   6.7%   +0.048 -> +0.017
+  BM_IA          0.7% ->   5.4%   -0.012 -> -0.004
+  CASHDEBT      22.7% ->  26.3%   +0.000 -> -0.129
+  CASHPR         2.3% ->   6.9%   +0.017 -> +0.001
+  CFP_IA         0.7% ->   5.4%   +0.223 -> -0.014
+  CHATOIA        2.0% ->   6.6%   +0.260 -> +0.157
+  CHEMPIA        3.3% ->   7.9%   -0.040 -> -0.039
+  CHPMIA         1.7% ->   6.4%   +0.639 -> +0.110
+  CONVIND        0.0% ->   4.9%   -0.000 -> -0.001
+  DEPR           2.7% ->   7.3%   +0.003 -> +0.006
+  DIVI           0.0% ->   4.9%   -0.012 -> -0.013
+  DIVO           0.0% ->   4.9%   +0.014 -> +0.010
+  GRCAPX        24.5% ->  28.0%   -0.012 -> -0.009
+  HERF           0.0% ->   4.9%   +0.002 -> +0.003
+  MVE_IA         0.7% ->   5.4%   +0.007 -> -0.005
+  ORGCAP         1.1% ->   5.8%   +0.009 -> +0.013
+  PCHCAPX_IA    13.4% ->  17.6%   +0.006 -> +0.000
+  PCHCURRAT     19.2% ->  23.1%   -0.023 -> -0.095
+  PCHDEPR       16.0% ->  19.8%   -0.072 -> -0.042
+  PCHQUICK      19.1% ->  23.0%   +0.015 -> -0.057
+  PCHSALEINV     6.3% ->  10.7%   +0.210 -> +0.112
+  PCTACC        26.5% ->  29.9%   +0.043 -> -0.014
+  RD            65.6% ->  67.1%   +0.010 -> +0.012
+  REALESTATE     0.0% ->   4.9%   +0.006 -> +0.006
+  ROAVOL         9.8% ->  14.0%   +0.000 -> +0.023
+  ROIC           0.3% ->   5.0%   +0.206 -> -0.014
+  SALECASH       2.1% ->   6.7%   +0.000 -> -0.003
+  SALEINV        0.2% ->   5.1%   +0.022 -> +0.003
+  SALEREC        0.2% ->   5.1%   +0.021 -> +0.006
+  SECURED       11.7% ->  16.2%   -0.007 -> -0.006
+  SECUREDIND     0.0% ->   4.9%   -0.002 -> -0.002
+  STDACC         8.8% ->  13.1%   -0.007 -> -0.005
+  LEV            1.1% ->   5.8%   -0.006 -> +0.009
+
+Market-model (ALPHA) panel: 485,784 -> 482,971 announcements (2,813 removed); EAR added

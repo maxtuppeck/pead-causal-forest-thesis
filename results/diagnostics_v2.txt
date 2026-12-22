@@ -1,0 +1,62 @@
+1  INFERENCE UNDER ALTERNATIVE CLUSTERING (t statistics), primary forest residuals
+  quantity                           estimate       HC3      firm   quarter    twoway  halfyear      year
+  forest moment                        +0.347      29.4      28.0      15.4      15.2      15.1      13.0
+  size-liquidity component (BLP)       -0.194               -14.1     -10.1     -10.1     -10.7     -10.1
+  SIZE Q1 - Q4                         +0.543                15.9      11.3      11.3      11.3       9.3
+  block component: first eigenvalue share 0.872, loadings SIZE +0.44, DOLVOL +0.48, VOL +0.46, TURNOVER +0.40, ILLIQ -0.47
+
+2  WITHIN SIZE TERCILES: feature T3 - T1 averaged over size terciles [95% CI, quarter clusters],
+   small minus large size tercile (t quarter / two-way), unconditional T3 - T1 for comparison
+  DOLVOL    within -0.19 [-0.25; -0.12] | small - large -0.26 (t -2.7 / -2.7) | unconditional -0.51 (t -11.8)
+  VOL       within -0.13 [-0.22; -0.05] | small - large -0.15 (t -1.5 / -1.5) | unconditional -0.45 (t -10.1)
+  TURNOVER  within -0.13 [-0.21; -0.05] | small - large -0.18 (t -1.7 / -1.7) | unconditional -0.38 (t -8.5)
+  ILLIQ     within +0.16 [+0.09; +0.23] | small - large +0.20 (t 2.1 / 2.1) | unconditional +0.49 (t 11.6)
+  BM        within +0.02 [-0.05; +0.10] | small - large -0.07 (t -0.7 / -0.7) | unconditional +0.21 (t 5.4)
+  ARBRISK   within -0.02 [-0.12; +0.08] | small - large -0.06 (t -0.6 / -0.6) | unconditional +0.20 (t 4.1)
+  BETA      within -0.13 [-0.22; -0.04] | small - large -0.22 (t -2.6 / -2.6) | unconditional -0.13 (t -2.9)
+
+3  Q1 - Q4 CONTRASTS: pooled quartiles versus quartiles formed within each calendar quarter (t quarter)
+  SIZE      pooled +0.543 (11.3)   within quarter +0.481 (11.5)
+  DOLVOL    pooled +0.548 (11.5)   within quarter +0.523 (12.8)
+  VOL       pooled +0.484 (10.0)   within quarter +0.507 (12.4)
+  TURNOVER  pooled +0.425 (8.1)   within quarter +0.383 (8.2)
+  ILLIQ     pooled -0.531 (-11.4)   within quarter -0.521 (-13.0)
+  BM        pooled -0.279 (-6.1)   within quarter -0.230 (-5.6)
+  ARBRISK   pooled -0.209 (-3.8)   within quarter -0.259 (-4.9)
+  BETA      pooled +0.161 (2.9)   within quarter +0.155 (2.7)
+
+4  PRE/POST COVID STACKED (each regime with its own forest residuals; firm clusters span both)
+  pre 0.347 | post 0.312 | post - pre -0.035
+    SE firm     0.041  95% CI [-0.12; +0.05]
+    SE quarter  0.083  95% CI [-0.20; +0.13]
+    SE twoway   0.083  95% CI [-0.20; +0.13]
+  SIZE Q1 - Q4 post minus pre -0.154 (t firm -1.34, t two-way -1.34)
+
+5  OVERLAP: residual treatment variation by size quartile
+  Q1: Var(D_res)/Var(D) 0.734 | mean D_res^2 6.08 | share of sum D_res^2 0.240
+  Q2: Var(D_res)/Var(D) 0.755 | mean D_res^2 6.26 | share of sum D_res^2 0.247
+  Q3: Var(D_res)/Var(D) 0.780 | mean D_res^2 6.44 | share of sum D_res^2 0.254
+  Q4: Var(D_res)/Var(D) 0.793 | mean D_res^2 6.54 | share of sum D_res^2 0.258
+
+6  DELISTING PROXY: CRSP series ends within 90 calendar days after the announcement (before Dec 2024)
+  flagged 0.0170 of announcements | by size quartile Q1 0.0240, Q2 0.0184, Q3 0.0150, Q4 0.0107
+  all              n 406,407: theta 0.347 | SIZE Q1..Q4 [0.627, 0.466, 0.235, 0.084] | Q1 - Q4 +0.543 (t 11.3)
+  without flagged  n 399,484: theta 0.344 | SIZE Q1..Q4 [0.611, 0.472, 0.237, 0.085] | Q1 - Q4 +0.526 (t 10.9)
+  moment among flagged only 0.479 (n 6,923)
+
+7  SELECTIVITY: 14_dml lasso residuals, forest sample versus excluded (SUE_BT available, V incomplete)
+  in forest sample  n 406,407: theta 0.335 (t quarter 16.2) | median SIZE 5.77 | median year 2003
+  excluded          n 17,733: theta 0.445 (t quarter 5.9) | median SIZE 4.41 | median year 1997
+
+8  TIME-AVERAGED SHARES (size quartiles within each calendar quarter)
+  mean market-value share: Q1 0.55%, Q2 2.28%, Q3 8.27%, Q4 88.91%
+  mean share of the summed effect: Q1 42.3%, Q2 28.7%, Q3 18.0%, Q4 11.0%
+  smaller half: 70.9% of the effect at 2.82% of market value
+  value-weighted moment 0.142 pp (t firm 5.9, t quarter 4.1, t two-way 3.9)
+  value-weighted, weights normalized within quarter 0.161 pp (t quarter 4.8, t two-way 5.2)
+
+9  PORTFOLIO VIEW: quarterly D10 - D1 mean CAR[2,61], raw SUE_BT sorts, mean over quarters (Newey-West, 2 lags)
+  EW: 3.18 pp over 60 days (t 13.0), 204 quarters
+  VW: 1.16 pp over 60 days (t 4.1), 204 quarters
+  EW mean CAR by decile (pp, mean over quarters): 0.65 / 0.58 / 1.46 / 1.44 / 1.79 / 1.99 / 2.33 / 2.29 / 2.87 / 3.82
+  linear fit 0.313 pp per decile, R2 0.927; D10 - D1 3.18 pp against 9 x slope 2.81 pp
