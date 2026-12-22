@@ -80,7 +80,7 @@ Internetquellen/  cited online sources (PDF)
 
 All data come from WRDS and are licensed to subscribing institutions only. The WRDS terms of use do not allow publishing them. This repository therefore contains neither `data/` nor the `.parquet` files in `results/`, which hold firm-level observations. All other results are included.
 
-The files used in the thesis are stored in a private Hugging Face repository that is accessible to the examiners: [LINK EINFÜGEN]. It contains `data/raw/`, `data/processed/` and the `.parquet` files of `results/`; copied into the same folders of this repository, they allow every stage from 04 on to be rerun.
+The files used in the thesis are stored in a private Hugging Face repository that is accessible to the examiners. It contains `data/raw/`, `data/processed/` and the `.parquet` files of `results/`; copied into the same folders of this repository, they allow every stage from 04 on to be rerun.
 
 Scripts 01 and 02 download the raw data with a WRDS account, and the later scripts build every other file from there. A new download differs slightly from the files used in the thesis (see Running the code).
 
