@@ -1,0 +1,54 @@
+2.1 MULTIPLE TESTING: Q1-Q4 contrasts of the group effects, full sample
+ feature  diff_pp  t_quarter  t_twoway  p_quarter  p_holm_quarter  p_twoway  p_holm_twoway  bonferroni_5pct_twoway
+    SIZE   0.5435    11.2786   11.2554     0.0000          0.0000    0.0000         0.0000                    True
+  DOLVOL   0.5480    11.4924   11.4779     0.0000          0.0000    0.0000         0.0000                    True
+     VOL   0.4836    10.0190   10.0190     0.0000          0.0000    0.0000         0.0000                    True
+TURNOVER   0.4253     8.0693    8.0442     0.0000          0.0000    0.0000         0.0000                    True
+   ILLIQ  -0.5306   -11.4122  -11.3658     0.0000          0.0000    0.0000         0.0000                    True
+      BM  -0.2790    -6.1238   -6.0430     0.0000          0.0000    0.0000         0.0000                    True
+ ARBRISK  -0.2090    -3.7835   -3.7709     0.0002          0.0003    0.0002         0.0003                    True
+    BETA   0.1609     2.9061    2.8819     0.0037          0.0037    0.0040         0.0040                    True
+
+2.2 COLLINEARITY OF THE FEATURES (CATE sample)
+          SIZE  DOLVOL   VOL  TURNOVER  ILLIQ    BM  ARBRISK  BETA
+SIZE     +1.00   +0.94 +0.82     +0.57  -0.95 -0.45    -0.53 +0.02
+DOLVOL   +0.94   +1.00 +0.93     +0.81  -0.98 -0.45    -0.37 +0.16
+VOL      +0.82   +0.93 +1.00     +0.84  -0.89 -0.39    -0.19 +0.23
+TURNOVER +0.57   +0.81 +0.84     +1.00  -0.75 -0.35    +0.02 +0.35
+ILLIQ    -0.95   -0.98 -0.89     -0.75  +1.00 +0.42    +0.48 -0.11
+BM       -0.45   -0.45 -0.39     -0.35  +0.42 +1.00    +0.08 -0.08
+ARBRISK  -0.53   -0.37 -0.19     +0.02  +0.48 +0.08    +1.00 +0.33
+BETA     +0.02   +0.16 +0.23     +0.35  -0.11 -0.08    +0.33 +1.00
+VIF (BLP scale): SIZE 103.5, DOLVOL 221.2, VOL 9.8, TURNOVER 34.9, ILLIQ 34.6, BM 1.3, ARBRISK 2.0, BETA 1.3
+
+2.3 LINEAR INTERACTIONS SUE x Z (joint, Z standardized), residuals of 14_dml, pp per decile per SD
+  market-model    Lasso  n 415,176: ATE +0.162 (t 7.0) | PASTRET -0.201 (t -8.6) | REPLAG +0.001 (t 0.0) | SAMEFIS -0.073 (t -3.9) | SIZE -0.172 (t -8.1) | BM -0.045 (t -2.1)
+  market-model    RF     n 415,176: ATE +0.255 (t 11.8) | PASTRET +0.033 (t 1.7) | REPLAG +0.011 (t 0.6) | SAMEFIS -0.104 (t -5.9) | SIZE -0.208 (t -9.9) | BM +0.001 (t 0.0)
+  market-adjusted Lasso  n 415,176: ATE +0.347 (t 17.1) | PASTRET +0.019 (t 1.7) | REPLAG +0.004 (t 0.2) | SAMEFIS -0.088 (t -5.6) | SIZE -0.188 (t -9.7) | BM +0.017 (t 0.8)
+  market-adjusted RF     n 415,176: ATE +0.386 (t 18.8) | PASTRET +0.057 (t 2.5) | REPLAG +0.002 (t 0.1) | SAMEFIS -0.108 (t -6.8) | SIZE -0.208 (t -10.3) | BM +0.003 (t 0.1)
+
+2.4 HETEROGENEITY UNDER OTHER LEARNERS AND SURPRISE MEASURES (market-adjusted, CATE sample)
+  forest (16_causal_forest)  n  406,407 ATE +0.349 pp | SIZE BLP -0.040 (t firm -0.24) | Q1-Q4 SIZE +0.543 (t 11.3), DOLVOL +0.548 (t 11.5), ILLIQ -0.531 (t -11.4)
+  SUE_BT_decile, lasso (14_dml) n  406,407 ATE +0.340 pp | SIZE BLP +0.025 (t firm 0.15) | Q1-Q4 SIZE +0.550 (t 12.4), DOLVOL +0.544 (t 12.0), ILLIQ -0.542 (t -12.1)
+  SUE_BT_decile, rf (14_dml) n  406,407 ATE +0.380 pp | SIZE BLP +0.229 (t firm 1.36) | Q1-Q4 SIZE +0.573 (t 11.8), DOLVOL +0.558 (t 11.2), ILLIQ -0.551 (t -11.4)
+  SUE_decile, lasso (14_dml) n  404,562 ATE +0.385 pp | SIZE BLP -0.258 (t firm -1.50) | Q1-Q4 SIZE +0.514 (t 10.2), DOLVOL +0.516 (t 9.6), ILLIQ -0.531 (t -9.6)
+  SUE_decile, rf (14_dml)    n  404,562 ATE +0.433 pp | SIZE BLP -0.007 (t firm -0.04) | Q1-Q4 SIZE +0.540 (t 9.8), DOLVOL +0.543 (t 9.1), ILLIQ -0.554 (t -9.1)
+  EAR_decile, lasso (14_dml) n  406,407 ATE +0.138 pp | SIZE BLP +0.745 (t firm 3.51) | Q1-Q4 SIZE -0.151 (t -2.8), DOLVOL -0.154 (t -2.9), ILLIQ +0.167 (t 3.2)
+  EAR_decile, rf (14_dml)    n  406,407 ATE +0.137 pp | SIZE BLP +1.139 (t firm 5.88) | Q1-Q4 SIZE -0.085 (t -1.6), DOLVOL -0.084 (t -1.6), ILLIQ +0.103 (t 1.9)
+
+2.5 LEAF SIZE (final forest refitted on the same residuals)
+  leaf  10: mean +0.352 pp, sd 0.319, OOB slope 0.68 (t qtr 13.4), SIZE Q1 +0.619 -> Q4 +0.102
+  leaf  25: mean +0.352 pp, sd 0.265, OOB slope 0.79 (t qtr 12.8), SIZE Q1 +0.617 -> Q4 +0.103
+  leaf  50: mean +0.352 pp, sd 0.243, OOB slope 0.85 (t qtr 12.4), SIZE Q1 +0.614 -> Q4 +0.105
+  leaf 100: mean +0.352 pp, sd 0.230, OOB slope 0.93 (t qtr 12.7), SIZE Q1 +0.613 -> Q4 +0.106
+
+2.7 PARTIALLY LINEAR COEFFICIENT VERSUS FOREST MEAN
+  moment on the forest residuals (variance-weighted): +0.3470 pp
+  mean of tau (equal weights):                        +0.3520 pp
+  tau weighted by D_res^2:                            +0.3472 pp
+  14_dml Lasso (n 424,140): +0.3401 pp, R²(D) 0.191
+  14_dml RF    (n 424,140): +0.3776 pp, R²(D) 0.265
+
+2.8 ECONOMIC MAGNITUDE (gross, before trading costs): implied CAR[2,61] spread D10 - D1 = 9 x theta
+  forest mean: +3.17 pp | forest-residual moment: +3.12 pp
+  smallest size quartile: +5.64 pp | largest: +0.75 pp

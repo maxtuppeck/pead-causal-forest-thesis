@@ -1,0 +1,9 @@
+Causal forest by regime v2 | cutoff 2020-03-01 | panel_final_v2.parquet
+Forest: 2000 trees, honest, min_samples_leaf = 50, folds by firm (K = 5)
+
+pre: n = 363,455, firms = 11,351, R²(Y) = 0.0535, R²(D) = 0.2391
+  tau mean +0.003530, sd 0.002542, share > 0 0.946
+  importance: DOLVOL 0.466, VOL 0.202, SIZE 0.182, ILLIQ 0.100, TURNOVER 0.015, ARBRISK 0.014, BM 0.010, BETA 0.010
+post: n = 42,952, firms = 3,206, R²(Y) = 0.0880, R²(D) = 0.2387
+  tau mean +0.003060, sd 0.002044, share > 0 0.990
+  importance: ARBRISK 0.212, SIZE 0.208, DOLVOL 0.106, ILLIQ 0.104, BETA 0.102, VOL 0.097, TURNOVER 0.097, BM 0.075

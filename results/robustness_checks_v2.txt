@@ -1,0 +1,46 @@
+1  JOINT SUE x Z PROJECTION ON THE RESIDUALS OF 14_dml (pp per decile per SD, t two-way)
+  market-adjusted Lasso five H&S moderators      n 406,407: ATE +0.345 (17.2) | PASTRET +0.018 (1.6) | REPLAG +0.006 (0.4) | SAMEFIS -0.088 (-5.7) | SIZE -0.191 (-10.5) | BM +0.015 (0.7)
+  market-adjusted Lasso + liquidity block        n 406,407: ATE +0.343 (16.7) | PASTRET +0.020 (1.7) | REPLAG +0.015 (1.0) | SAMEFIS -0.089 (-5.8) | SIZE +0.004 (0.0) | BM +0.016 (0.7) | DOLVOL -0.174 (-0.6) | VOL +0.007 (0.1) | TURNOVER -0.001 (-0.0) | ILLIQ +0.037 (0.5)
+  market-adjusted Lasso + block, ARBRISK, BETA   n 406,407: ATE +0.342 (16.7) | PASTRET +0.020 (1.7) | REPLAG +0.013 (0.9) | SAMEFIS -0.089 (-5.8) | SIZE -0.016 (-0.1) | BM +0.015 (0.7) | DOLVOL -0.168 (-0.6) | VOL +0.023 (0.4) | TURNOVER +0.012 (0.1) | ILLIQ +0.045 (0.6) | ARBRISK -0.001 (-0.0) | BETA -0.042 (-2.0)
+  market-adjusted RF    five H&S moderators      n 406,407: ATE +0.384 (18.6) | PASTRET +0.056 (2.4) | REPLAG +0.006 (0.3) | SAMEFIS -0.108 (-6.8) | SIZE -0.209 (-10.4) | BM +0.005 (0.2)
+  market-adjusted RF    + liquidity block        n 406,407: ATE +0.383 (18.2) | PASTRET +0.055 (2.3) | REPLAG +0.011 (0.7) | SAMEFIS -0.108 (-6.9) | SIZE +0.127 (0.6) | BM +0.007 (0.3) | DOLVOL -0.485 (-1.5) | VOL +0.072 (1.4) | TURNOVER +0.092 (0.8) | ILLIQ -0.012 (-0.2)
+  market-adjusted RF    + block, ARBRISK, BETA   n 406,407: ATE +0.382 (18.1) | PASTRET +0.054 (2.3) | REPLAG +0.009 (0.6) | SAMEFIS -0.108 (-6.8) | SIZE +0.118 (0.5) | BM +0.006 (0.2) | DOLVOL -0.497 (-1.6) | VOL +0.080 (1.6) | TURNOVER +0.104 (0.9) | ILLIQ -0.022 (-0.3) | ARBRISK +0.007 (0.2) | BETA -0.034 (-1.6)
+  market-model    Lasso five H&S moderators      n 406,407: ATE +0.159 (7.0) | PASTRET -0.204 (-9.1) | REPLAG +0.006 (0.3) | SAMEFIS -0.075 (-4.0) | SIZE -0.177 (-8.8) | BM -0.052 (-2.5)
+  market-model    Lasso + liquidity block        n 406,407: ATE +0.156 (6.8) | PASTRET -0.204 (-9.8) | REPLAG +0.025 (1.5) | SAMEFIS -0.076 (-4.2) | SIZE +0.721 (3.3) | BM -0.033 (-1.6) | DOLVOL -1.120 (-3.7) | VOL -0.024 (-0.4) | TURNOVER +0.314 (2.5) | ILLIQ -0.013 (-0.2)
+  market-model    Lasso + block, ARBRISK, BETA   n 406,407: ATE +0.154 (6.8) | PASTRET -0.203 (-9.4) | REPLAG +0.022 (1.3) | SAMEFIS -0.075 (-4.2) | SIZE +0.678 (3.1) | BM -0.035 (-1.7) | DOLVOL -1.092 (-3.6) | VOL +0.009 (0.2) | TURNOVER +0.337 (2.7) | ILLIQ +0.019 (0.2) | ARBRISK -0.011 (-0.3) | BETA -0.080 (-4.0)
+  market-model    RF    five H&S moderators      n 406,407: ATE +0.251 (11.6) | PASTRET +0.029 (1.5) | REPLAG +0.016 (0.9) | SAMEFIS -0.105 (-5.9) | SIZE -0.210 (-10.0) | BM -0.000 (-0.0)
+  market-model    RF    + liquidity block        n 406,407: ATE +0.248 (11.3) | PASTRET +0.034 (1.7) | REPLAG +0.032 (1.8) | SAMEFIS -0.107 (-6.2) | SIZE +0.134 (0.6) | BM -0.001 (-0.0) | DOLVOL -0.502 (-1.6) | VOL +0.055 (1.1) | TURNOVER +0.001 (0.0) | ILLIQ -0.089 (-1.1)
+  market-model    RF    + block, ARBRISK, BETA   n 406,407: ATE +0.246 (11.2) | PASTRET +0.036 (1.8) | REPLAG +0.030 (1.6) | SAMEFIS -0.106 (-6.2) | SIZE +0.091 (0.4) | BM -0.002 (-0.1) | DOLVOL -0.463 (-1.5) | VOL +0.086 (1.7) | TURNOVER +0.018 (0.1) | ILLIQ -0.051 (-0.6) | ARBRISK -0.015 (-0.5) | BETA -0.068 (-3.4)
+
+2  EFFECT BY SIZE DECILE (forest residuals) AGAINST THE LINEAR PROJECTION ON SIZE, pp (SE quarter)
+  D1   realized +0.641 (0.062)  linear +0.661  difference / SE -0.3
+  D2   realized +0.662 (0.048)  linear +0.567  difference / SE +2.0
+  D3   realized +0.528 (0.047)  linear +0.503  difference / SE +0.5
+  D4   realized +0.507 (0.043)  linear +0.446  difference / SE +1.4
+  D5   realized +0.395 (0.044)  linear +0.392  difference / SE +0.1
+  D6   realized +0.291 (0.041)  linear +0.337  difference / SE -1.1
+  D7   realized +0.222 (0.046)  linear +0.280  difference / SE -1.3
+  D8   realized +0.100 (0.042)  linear +0.215  difference / SE -2.7
+  D9   realized +0.050 (0.040)  linear +0.136  difference / SE -2.1
+  D10  realized +0.134 (0.037)  linear -0.016  difference / SE +4.0
+
+3  WITHIN SIZE TERCILES, TERCILES FORMED WITHIN EACH CALENDAR QUARTER: average T3 - T1 (t quarter)
+  DOLVOL    average -0.18 (t -5.4) | small - large -0.19 (t -2.2)
+  VOL       average -0.15 (t -3.7) | small - large -0.09 (t -1.0)
+  TURNOVER  average -0.16 (t -3.9) | small - large -0.21 (t -2.2)
+  ILLIQ     average +0.16 (t 5.8) | small - large +0.14 (t 1.6)
+  BM        average +0.01 (t 0.4) | small - large -0.12 (t -1.5)
+  ARBRISK   average -0.01 (t -0.2) | small - large -0.07 (t -0.7)
+  BETA      average -0.12 (t -2.5) | small - large -0.12 (t -1.4)
+
+4  CALIBRATION REGRESSION: beta_1 (mean prediction) and beta_2 (differential prediction), t quarter
+  OOB, full sample             beta_1 0.004 (t 15.9) | beta_2 0.912 (t 12.9; against 1: -1.2)
+  firm held-out                beta_1 0.004 (t 15.9) | beta_2 0.883 (t 12.2; against 1: -1.6)
+  OOB, post-March 2020 forest  beta_1 0.003 (t 3.8) | beta_2 0.348 (t 1.6; against 1: -2.9)
+
+5  COUNTS
+  Table 5.2 sample (SUE_BT residual and PASTRET, REPLAG, SAMEFIS, SIZE, BM available): 415,176
+  post-March 2020 forest: 42,952 announcements, 20 calendar quarters, first 2020-03-02, last 2024-10-03; announcements in the last quarter 12
+  control list, decisions: bleibt 73, raus 39, bleibt (verzögert) 34, entfällt 7
+  lagged controls by source: Compustat 22, Compustat 7, Compustat 4, CRSP 1
+  VOL in the panel: median 107,010,000.0, mean 1,047,961,561.7; TURNOVER median 0.0030; DOLVOL median 779,004.0

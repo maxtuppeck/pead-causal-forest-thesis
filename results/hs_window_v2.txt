@@ -1,0 +1,12 @@
+ATE market-adjusted Lasso full       n  424,140 theta +0.00340 t 2way  15.87
+ATE market-adjusted Lasso hs_window  n  337,921 theta +0.00329 t 2way  13.68
+ATE market-adjusted RF    full       n  424,140 theta +0.00378 t 2way  16.99
+ATE market-adjusted RF    hs_window  n  337,921 theta +0.00364 t 2way  14.86
+ATE market-model    Lasso full       n  424,140 theta +0.00152 t 2way   6.29
+ATE market-model    Lasso hs_window  n  337,921 theta +0.00164 t 2way   6.25
+ATE market-model    RF    full       n  424,140 theta +0.00247 t 2way  10.58
+ATE market-model    RF    hs_window  n  337,921 theta +0.00252 t 2way   9.73
+BLP full       n  406,407 | ATE t 2way 15.46 | SIZE coef -0.0402 pp, t 2way -0.19
+     forest mean tau +0.003520, share > 0 0.970
+BLP hs_window  n  326,508 | ATE t 2way 13.59 | SIZE coef -0.0525 pp, t 2way -0.24
+     forest mean tau +0.003495, share > 0 0.968

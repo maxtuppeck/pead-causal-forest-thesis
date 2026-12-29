@@ -1,0 +1,18 @@
+market-adjusted 14_dml                  Lasso    SUE_BT_decile  n  424,140 theta +0.00340  t: HC3  29.47 firm  26.56 qtr  16.42 2way  15.87 half  15.13 year  13.13
+market-adjusted 14_dml                  Lasso    SUE_decile     n  474,186 theta +0.00406  t: HC3  32.07 firm  29.71 qtr  17.76 2way  17.34 half  16.33 year  13.70
+market-adjusted 14_dml                  Lasso    SUE_SD         n  424,140 theta +0.00507  t: HC3  25.58 firm  24.12 qtr  11.39 2way  11.25 half  11.59 year  11.01
+market-adjusted 14_dml                  Lasso    EAR_decile     n  482,971 theta +0.00138  t: HC3   9.31 firm   7.91 qtr   6.00 2way   5.57 half   5.51 year   5.20
+market-adjusted 14_dml                  RF       SUE_BT_decile  n  424,140 theta +0.00378  t: HC3  31.80 firm  29.91 qtr  17.32 2way  16.99 half  16.51 year  15.30
+market-adjusted 14_dml                  RF       SUE_decile     n  474,186 theta +0.00455  t: HC3  33.54 firm  31.73 qtr  17.66 2way  17.39 half  16.27 year  14.24
+market-adjusted 14_dml                  RF       SUE_SD         n  424,140 theta +0.00530  t: HC3  25.85 firm  24.82 qtr  12.18 2way  12.07 half  12.08 year  11.27
+market-adjusted 14_dml                  RF       EAR_decile     n  482,971 theta +0.00127  t: HC3   8.68 firm   7.65 qtr   4.98 2way   4.76 half   4.50 year   4.22
+market-model    14_dml                  Lasso    SUE_BT_decile  n  424,140 theta +0.00152  t: HC3  12.44 firm  11.20 qtr   6.48 2way   6.29 half   5.93 year   5.24
+market-model    14_dml                  Lasso    SUE_decile     n  474,186 theta +0.00169  t: HC3  12.64 firm  11.73 qtr   6.68 2way   6.53 half   6.04 year   5.30
+market-model    14_dml                  Lasso    SUE_SD         n  424,140 theta +0.00281  t: HC3  13.42 firm  12.50 qtr   6.90 2way   6.76 half   6.57 year   6.06
+market-model    14_dml                  Lasso    EAR_decile     n  482,971 theta +0.00073  t: HC3   4.83 firm   4.10 qtr   2.93 2way   2.74 half   2.75 year   2.50
+market-model    14_dml                  RF       SUE_BT_decile  n  424,140 theta +0.00247  t: HC3  20.13 firm  19.27 qtr  10.71 2way  10.58 half   9.73 year   8.95
+market-model    14_dml                  RF       SUE_decile     n  474,186 theta +0.00295  t: HC3  20.95 firm  20.09 qtr  10.76 2way  10.64 half   9.62 year   8.58
+market-model    14_dml                  RF       SUE_SD         n  424,140 theta +0.00417  t: HC3  19.66 firm  18.97 qtr  10.37 2way  10.27 half   9.67 year   8.87
+market-model    14_dml                  RF       EAR_decile     n  482,971 theta +0.00079  t: HC3   5.32 firm   4.81 qtr   3.01 2way   2.90 half   2.70 year   2.42
+market-adjusted 16_causal_forest forest residualsRF/Lasso SUE_BT_decile  n  406,407 theta +0.00347  t: HC3  29.37 firm  28.00 qtr  15.42 2way  15.21 half  15.12 year  13.05
+market-model    16_causal_forest forest residualsRF/Lasso SUE_BT_decile  n  406,407 theta +0.00232  t: HC3  19.02 firm  18.49 qtr   9.77 2way   9.70 half   9.33 year   8.19

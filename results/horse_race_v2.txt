@@ -1,0 +1,16 @@
+HORSE RACE OUT OF SAMPLE BY FIRM FOLDS (script 27_horse_race)
+n = 406,407 announcements, 12,340 firms, 5 firm folds; constant effect per fold [0.00342, 0.00342, 0.0035, 0.00351, 0.00352]
+
+  model                                       slope  t qtr  t 2way  G5-G1 pp  t qtr  R-loss gain
+  causal forest (26_firm_holdout)              0.88   12.2    12.1     0.557   11.3        27.98
+  SIZE linear + quadratic                      0.99   10.9    10.8     0.554   10.2        26.10
+  eight features linear                        0.96   11.5    11.4     0.551   10.7        27.13
+  block component + BM, ARBRISK, BETA          0.98   11.5    11.4     0.555   10.9        27.43
+  linear + squares + pairwise interactions     0.78   11.8    11.4     0.531   10.7        23.20
+  decile dummies per feature (additive)        0.80   12.1    12.0     0.510   10.7        23.47
+
+Paired R-loss tests (gain of the first over the second, x 1e6; t clustered by quarter)
+  forest vs constant: +27.98 (t 5.3)
+  eight features linear vs constant: +27.13 (t 5.5)
+  forest vs eight features linear: +0.85 (t 0.3)
+  forest vs block component + BM, ARBRISK, BETA: +0.55 (t 0.2)

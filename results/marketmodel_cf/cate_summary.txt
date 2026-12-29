@@ -1,0 +1,6 @@
+Causal forest v2 | panel_final_v2_ALPHA.parquet | n = 406,407 | firms = 12,340
+Forest: 2000 trees, honest, min_samples_leaf = 50, folds by firm (K = 5)
+Nuisance: Y random forest (200 trees), T lasso; X = V (8), W = 110 controls
+Cross-fitted R²(Y) = 0.2254, R²(D) = 0.2321
+tau: mean +0.002362, sd 0.002640, min -0.00619, max +0.01290, P10 -0.00071, P90 +0.00589, share > 0 0.773
+Feature importance: DOLVOL 0.496, VOL 0.279, ILLIQ 0.083, ARBRISK 0.053, SIZE 0.042, TURNOVER 0.023, BM 0.012, BETA 0.012

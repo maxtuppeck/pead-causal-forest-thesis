@@ -1,0 +1,15 @@
+DML v2 without EARET | panel_final_v2.parquet | n = 482,971 | firms = 14,613 | folds by firm (K = 5)
+Set noEARET: drops EARET; 103 common controls + 16 extra (H&S variables, V)
+Set noEARET_noRUNUP: drops EARET, RUNUP; 103 common controls + 15 extra (H&S variables, V)
+Rows and folds identical to results_v2/dml_residuals.parquet: True
+
+SUE_BT_decile  Lasso  noEARET          theta +0.00359 se 0.00011 t +31.51 R²(Y) 0.024 R²(D) 0.173 n 424,140  | with EARET: theta +0.00340 t +29.47 R²(D) 0.191
+SUE_decile     Lasso  noEARET          theta +0.00426 se 0.00012 t +34.24 R²(Y) 0.024 R²(D) 0.177 n 474,186  | with EARET: theta +0.00406 t +32.07 R²(D) 0.199
+SUE_SD         Lasso  noEARET          theta +0.00535 se 0.00020 t +27.22 R²(Y) 0.024 R²(D) 0.131 n 424,140  | with EARET: theta +0.00507 t +25.58 R²(D) 0.146
+EAR_decile     Lasso  noEARET          theta +0.00174 se 0.00011 t +15.74 R²(Y) 0.024 R²(D) 0.007 n 482,971  | with EARET: theta +0.00138 t  +9.31 R²(D) 0.420
+EAR_decile     Lasso  noEARET_noRUNUP  theta +0.00172 se 0.00011 t +15.64 R²(Y) 0.024 R²(D) 0.004 n 482,971  | with EARET: theta +0.00138 t  +9.31 R²(D) 0.420
+SUE_BT_decile  RF     noEARET          theta +0.00393 se 0.00012 t +33.31 R²(Y) 0.049 R²(D) 0.255 n 424,140  | with EARET: theta +0.00378 t +31.80 R²(D) 0.265
+SUE_decile     RF     noEARET          theta +0.00471 se 0.00013 t +35.15 R²(Y) 0.049 R²(D) 0.309 n 474,186  | with EARET: theta +0.00455 t +33.54 R²(D) 0.324
+SUE_SD         RF     noEARET          theta +0.00555 se 0.00020 t +27.24 R²(Y) 0.049 R²(D) 0.216 n 424,140  | with EARET: theta +0.00530 t +25.85 R²(D) 0.224
+EAR_decile     RF     noEARET          theta +0.00153 se 0.00011 t +13.98 R²(Y) 0.049 R²(D) 0.011 n 482,971  | with EARET: theta +0.00127 t  +8.68 R²(D) 0.412
+EAR_decile     RF     noEARET_noRUNUP  theta +0.00151 se 0.00011 t +13.83 R²(Y) 0.048 R²(D) 0.008 n 482,971  | with EARET: theta +0.00127 t  +8.68 R²(D) 0.412

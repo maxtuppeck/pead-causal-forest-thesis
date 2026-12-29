@@ -1,0 +1,64 @@
+panel: n 482,971 firms 14,613 1974-02-01 - 2024-10-03
+CAR_2_61       N  482,971 mean     0.0184 sd     0.2008 p25    -0.0852 med     0.0095 p75     0.1116 min    -0.5705 max     0.7185
+SUE_BT         N  424,140 mean    -0.2242 sd    21.4511 p25    -0.7664 med    -0.0000 p75     0.7080 min -13782.5209 max   168.9465
+SUE_BT_decile  N  424,140 mean     5.4995 sd     2.8732 p25     3.0000 med     5.0000 p75     8.0000 min     1.0000 max    10.0000
+SUE            N  474,186 mean     0.0001 sd     0.0551 p25    -0.0072 med     0.0010 p75     0.0073 min    -0.2667 max     0.2746
+SUE_decile     N  474,186 mean     5.4997 sd     2.8732 p25     3.0000 med     5.0000 p75     8.0000 min     1.0000 max    10.0000
+EAR_decile     N  482,971 mean     5.4996 sd     2.8732 p25     3.0000 med     5.0000 p75     8.0000 min     1.0000 max    10.0000
+PASTRET        N  482,971 mean     0.1348 sd     0.6467 p25    -0.1576 med     0.0615 p75     0.3023 min    -0.9949 max    63.3801
+REPLAG         N  482,971 mean    33.8370 sd    15.8575 p25    23.0000 med    31.0000 p75    40.0000 min     1.0000 max   180.0000
+SAMEFIS        N  482,971 mean     0.7461 sd     0.4352 p25     0.0000 med     1.0000 p75     1.0000 min     0.0000 max     1.0000
+SIZE           N  482,971 mean     5.7180 sd     2.1125 p25     4.1074 med     5.5567 p75     7.1654 min     1.8656 max    11.1882
+BETA           N  481,387 mean     1.0121 sd     0.5879 p25     0.6063 med     0.9463 p75     1.3378 min    -5.5379 max    22.5394
+BM             N  472,415 mean     0.7454 sd     0.6169 p25     0.3293 med     0.5918 p75     0.9617 min     0.0342 max     3.5835
+ILLIQ          N  471,302 mean     2.3424 sd     7.9165 p25     0.0024 med     0.0381 p75     0.6538 min     0.0000 max    57.0818
+ARBRISK        N  482,971 mean    11.6063 sd    15.8633 p25     2.7971 med     5.9468 p75    13.3034 min     0.6014 max    96.5118
+DOLVOL         N  478,537 mean    20.9375 sd    65.1599 p25     0.0851 med     0.7790 p75     8.2718 min     0.0028 max   464.9521
+VOL            N  478,854 mean    10.4796 sd    27.9497 p25     0.1629 med     1.0701 p75     6.6852 min     0.0047 max   193.5457
+TURNOVER       N  478,537 mean     0.0052 sd     0.0062 p25     0.0012 med     0.0030 p75     0.0068 min     0.0002 max     0.0352
+pre/post in panel: 433,699 / 49,272
+quarters in panel: 204
+
+H&S interactions:
+              panel   spec       n variable   coef_pp     t_firm   t_twoway
+0      market-model  Lasso  415176      ATE  0.161678  12.605589   7.031647
+1      market-model  Lasso  415176  PASTRET -0.200613 -10.560967  -8.617357
+2      market-model  Lasso  415176   REPLAG  0.000547   0.036913   0.031403
+3      market-model  Lasso  415176  SAMEFIS -0.073268  -6.221265  -3.913547
+4      market-model  Lasso  415176     SIZE -0.171906 -10.975528  -8.141929
+5      market-model  Lasso  415176       BM -0.044665  -2.241758  -2.067354
+6      market-model     RF  415176      ATE  0.254666  20.190054  11.839498
+7      market-model     RF  415176  PASTRET  0.032919   2.025580   1.732890
+8      market-model     RF  415176   REPLAG  0.011085   0.743721   0.603417
+9      market-model     RF  415176  SAMEFIS -0.103758  -8.569540  -5.928899
+10     market-model     RF  415176     SIZE -0.208270 -14.271714  -9.917895
+11     market-model     RF  415176       BM  0.000780   0.039414   0.034475
+12  market-adjusted  Lasso  415176      ATE  0.346761  27.696812  17.146542
+13  market-adjusted  Lasso  415176  PASTRET  0.019380   1.693272   1.683412
+14  market-adjusted  Lasso  415176   REPLAG  0.003833   0.272174   0.246147
+15  market-adjusted  Lasso  415176  SAMEFIS -0.087775  -7.741102  -5.604198
+16  market-adjusted  Lasso  415176     SIZE -0.187734 -12.142437  -9.702003
+17  market-adjusted  Lasso  415176       BM  0.016763   0.873575   0.802080
+18  market-adjusted     RF  415176      ATE  0.386372  31.197800  18.807357
+19  market-adjusted     RF  415176  PASTRET  0.057291   3.137551   2.460754
+20  market-adjusted     RF  415176   REPLAG  0.002138   0.149016   0.127665
+21  market-adjusted     RF  415176  SAMEFIS -0.108187  -9.341003  -6.782775
+22  market-adjusted     RF  415176     SIZE -0.208337 -14.509992 -10.270912
+23  market-adjusted     RF  415176       BM  0.003157   0.164999   0.136000
+
+leaf sizes:
+   min_samples_leaf   mean_pp     sd_pp  oob_slope  oob_slope_t_qtr  size_q1_pp  size_q4_pp
+0                10  0.352026  0.319177   0.682326        13.426227    0.618600    0.102358
+1                25  0.352090  0.264526   0.786663        12.825993    0.617326    0.103039
+2                50  0.351872  0.242901   0.850352        12.357870    0.614476    0.104739
+3               100  0.351568  0.230266   0.929544        12.674843    0.612645    0.106032
+
+heterogeneity robustness:
+                       residuals       n    ate_pp  size_coef_pp  size_t_firm  size_t_twoway  SIZE_q1q4_pp  SIZE_q1q4_t_qtr  DOLVOL_q1q4_pp  DOLVOL_q1q4_t_qtr  TURNOVER_q1q4_pp  TURNOVER_q1q4_t_qtr  ILLIQ_q1q4_pp  ILLIQ_q1q4_t_qtr  BM_q1q4_pp  BM_q1q4_t_qtr
+0      forest (16_causal_forest)  406407  0.349495     -0.040226    -0.241212      -0.187678      0.543467        11.278612        0.548047          11.492371          0.425317             8.069348      -0.530615        -11.412203   -0.279020      -6.123838
+1  SUE_BT_decile, lasso (14_dml)  406407  0.339949      0.025285     0.150651       0.136539      0.549719        12.359625        0.543750          12.032868          0.420905             8.759616      -0.542167        -12.142708   -0.302133      -7.157146
+2     SUE_BT_decile, rf (14_dml)  406407  0.379540      0.228578     1.358124       1.115526      0.572736        11.846722        0.558261          11.234407          0.403473             7.389584      -0.550794        -11.436563   -0.274748      -6.230490
+3     SUE_decile, lasso (14_dml)  404562  0.384806     -0.257594    -1.497846      -1.282303      0.514086        10.174108        0.515568           9.579579          0.497143             8.457443      -0.530803         -9.646839   -0.255472      -5.392461
+4        SUE_decile, rf (14_dml)  404562  0.432827     -0.007000    -0.038680      -0.032608      0.540244         9.809843        0.542840           9.127370          0.502119             7.580435      -0.553965         -9.119442   -0.215059      -4.049895
+5     EAR_decile, lasso (14_dml)  406407  0.138155      0.745124     3.511440       3.240492     -0.151465        -2.780676       -0.154122          -2.900422         -0.191932            -3.453897       0.167262          3.185504    0.161502       3.390734
+6        EAR_decile, rf (14_dml)  406407  0.137490      1.138776     5.879136       5.424038     -0.084745        -1.565859       -0.084191          -1.551241         -0.155607            -2.909318       0.102879          1.895911    0.143776       2.875354

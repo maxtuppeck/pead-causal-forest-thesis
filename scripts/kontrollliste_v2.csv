@@ -1,0 +1,189 @@
+﻿variable;rolle;entscheidung;grund;duplikat_von;quelle;zeitpunkt;anteil_fehlend;spearman_mit_SUE_BT;beschreibung_en
+BETASQ;Kontrolle;raus;Duplikat: exakt BETA² (Skript 07);BETA;CRSP (Skript 07);vor der Ankündigung;0,003;-0,009;Beta squared
+BM_comp;Kontrolle;raus;Duplikat: Compustat-BM des gemeldeten Quartals, Spearman 0,944 mit BM;BM;Compustat (Skript 04);gemeldetes Quartal;0,007;-0,017;Book-to-market from Compustat
+PS;Kontrolle;raus;Duplikat: in 98,8 % der Fälle gleich MS;MS;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,17;-0,126;Financial statement score (copy)
+actq;Kontrolle;raus;Wert des gemeldeten Quartals, wird mit der Ankündigung veröffentlicht;;Compustat (Skript 04);gemeldetes Quartal;0,184;0,002;Current assets
+atq;Kontrolle;raus;Wert des gemeldeten Quartals, wird mit der Ankündigung veröffentlicht;;Compustat (Skript 04);gemeldetes Quartal;0,011;-0,001;Total assets
+book_eq;Kontrolle;raus;Wert des gemeldeten Quartals, wird mit der Ankündigung veröffentlicht;;Compustat (Skript 04);gemeldetes Quartal;0,0;-0,0;Book equity
+capsq;Kontrolle;raus;Wert des gemeldeten Quartals, wird mit der Ankündigung veröffentlicht;;Compustat (Skript 04);gemeldetes Quartal;0,033;-0,0;Capital surplus
+ceqq;Kontrolle;raus;Wert des gemeldeten Quartals, wird mit der Ankündigung veröffentlicht;;Compustat (Skript 04);gemeldetes Quartal;0,006;-0,001;Common equity
+cheq;Kontrolle;raus;Wert des gemeldeten Quartals, wird mit der Ankündigung veröffentlicht;;Compustat (Skript 04);gemeldetes Quartal;0,015;0,011;Cash and short-term investments
+cogsq;Kontrolle;raus;Wert des gemeldeten Quartals, wird mit der Ankündigung veröffentlicht;;Compustat (Skript 04);gemeldetes Quartal;0,016;-0,0;Cost of goods sold
+cshoq;Kontrolle;raus;Wert des gemeldeten Quartals, wird mit der Ankündigung veröffentlicht;;Compustat (Skript 04);gemeldetes Quartal;0,007;0,002;Common shares outstanding
+dlcq;Kontrolle;raus;Wert des gemeldeten Quartals, wird mit der Ankündigung veröffentlicht;;Compustat (Skript 04);gemeldetes Quartal;0,056;-0,006;Debt in current liabilities
+dlttq;Kontrolle;raus;Wert des gemeldeten Quartals, wird mit der Ankündigung veröffentlicht;;Compustat (Skript 04);gemeldetes Quartal;0,012;-0,001;Long-term debt
+dpq;Kontrolle;raus;Wert des gemeldeten Quartals, wird mit der Ankündigung veröffentlicht;;Compustat (Skript 04);gemeldetes Quartal;0,122;0,0;Depreciation and amortization
+epsfxq;Kontrolle;raus;Wert des gemeldeten Quartals, wird mit der Ankündigung veröffentlicht;;Compustat (Skript 04);gemeldetes Quartal;0,0;0,2;Diluted EPS excl. extraordinary items
+epsfxq_f;Kontrolle;raus;Wert des gemeldeten Quartals, wird mit der Ankündigung veröffentlicht;;Compustat (Skript 04);gemeldetes Quartal;0,0;0,2;Copy of epsfxq
+epspxq;Kontrolle;raus;Wert des gemeldeten Quartals, wird mit der Ankündigung veröffentlicht;;Compustat (Skript 04);gemeldetes Quartal;0,0;0,2;Basic EPS excl. extraordinary items
+ff48;Kontrolle;raus;Duplikat: Branchencode, redundant zu ff49;ff49;Compustat (Skript 04);statisch;0,0;-0,007;Fama-French 48 industry
+fyear_lag1;Kontrolle;raus;Duplikat: Jahreszahl, redundant zu year;year;Compustat (Skript 04);vor der Ankündigung;0,0;-0,002;Fiscal year of the preceding record
+ibq;Kontrolle;raus;Wert des gemeldeten Quartals, wird mit der Ankündigung veröffentlicht;;Compustat (Skript 04);gemeldetes Quartal;0,0;0,162;Income before extraordinary items
+invtq;Kontrolle;raus;Wert des gemeldeten Quartals, wird mit der Ankündigung veröffentlicht;;Compustat (Skript 04);gemeldetes Quartal;0,038;-0,003;Inventories
+ivol_ff3_21d;Kontrolle;raus;Duplikat: identisch mit IDIOVOL (Skript 07);IDIOVOL;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,04;-0,024;Idiosyncratic volatility, three-factor model, 21 days
+lctq;Kontrolle;raus;Wert des gemeldeten Quartals, wird mit der Ankündigung veröffentlicht;;Compustat (Skript 04);gemeldetes Quartal;0,182;0,003;Current liabilities
+me_company;Kontrolle;raus;Duplikat: Marktwert auf Unternehmensebene, Spearman 0,998 mit SIZE;SIZE;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,0;0,008;Market equity, company level
+mkt_eq;Kontrolle;raus;Duplikat: Marktwert am Quartalsende, Spearman 0,995 mit SIZE;SIZE;Compustat (Skript 04);vor der Ankündigung;0,007;0,006;Market equity at fiscal quarter end
+n_announcers;Kontrolle;raus;Duplikat: Rohzahl, NRANK ist ihr Dezil;NRANK;Compustat (Skript 04);Ankündigungstag;0,0;0,007;Number of firms announcing on the same day
+niq;Kontrolle;raus;Wert des gemeldeten Quartals, wird mit der Ankündigung veröffentlicht;;Compustat (Skript 04);gemeldetes Quartal;0,0;0,158;Net income
+prccq_f;Kontrolle;raus;Duplikat: Kopie von prccq;prccq;Compustat (Skript 04);vor der Ankündigung;0,0;0,014;Copy of prccq
+pstkq;Kontrolle;raus;Wert des gemeldeten Quartals, wird mit der Ankündigung veröffentlicht;;Compustat (Skript 04);gemeldetes Quartal;0,006;0,0;Preferred stock
+rectq;Kontrolle;raus;Wert des gemeldeten Quartals, wird mit der Ankündigung veröffentlicht;;Compustat (Skript 04);gemeldetes Quartal;0,031;0,002;Receivables
+revtq;Kontrolle;raus;Wert des gemeldeten Quartals, wird mit der Ankündigung veröffentlicht;;Compustat (Skript 04);gemeldetes Quartal;0,109;0,013;Revenue
+saleq;Kontrolle;raus;Wert des gemeldeten Quartals, wird mit der Ankündigung veröffentlicht;;Compustat (Skript 04);gemeldetes Quartal;0,002;0,013;Sales
+seqq;Kontrolle;raus;Wert des gemeldeten Quartals, wird mit der Ankündigung veröffentlicht;;Compustat (Skript 04);gemeldetes Quartal;0,003;-0,001;Stockholders' equity
+sic;Kontrolle;raus;Duplikat: Branchencode, redundant zu ff49;ff49;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,002;-0,006;SIC industry code
+surprise;Kontrolle;raus;Bestandteil des Treatments: Zähler von SUE und SUE_BT (EPS-Veränderung des gemeldeten Quartals);;Compustat (Skript 04);gemeldetes Quartal;0,0;0,771;EPS change against the same quarter of the previous year
+surprise_std;Kontrolle;raus;Bestandteil des Treatments: Streuung der Surprises einschließlich des aktuellen Quartals;;Compustat (Skript 04);gemeldetes Quartal;0,083;0,01;Standard deviation of the last eight surprises incl. the current one
+txpq;Kontrolle;raus;Wert des gemeldeten Quartals, wird mit der Ankündigung veröffentlicht;;Compustat (Skript 04);gemeldetes Quartal;0,214;0,033;Income taxes payable
+xrdq;Kontrolle;raus;Wert des gemeldeten Quartals, wird mit der Ankündigung veröffentlicht;;Compustat (Skript 04);gemeldetes Quartal;0,655;0,007;R&D expense
+xsgaq;Kontrolle;raus;Wert des gemeldeten Quartals, wird mit der Ankündigung veröffentlicht;;Compustat (Skript 04);gemeldetes Quartal;0,16;0,001;SG&A expense
+ABSACC;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 07);gemeldetes Quartal;0,062;0,042;Absolute accruals
+ACC;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 07);gemeldetes Quartal;0,264;0,058;Working capital accruals
+AEAVOL;Kontrolle;bleibt (verzögert);"Volumen am Ankündigungstag (t-1 bis t), Reaktion auf die Meldung; verzögert auf die vorherige Ankündigung wie bei Green et al. (2017); Skript 13 setzt den Wert des Vorquartals ein";;CRSP (Skript 05);Ankündigungstag;0,019;0,047;Abnormal dollar volume on days t-1 to t
+BM_IA;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 08);gemeldetes Quartal;0,007;-0,012;Industry-adjusted book-to-market
+CASHDEBT;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 04);gemeldetes Quartal;0,226;0,001;Cash flow to debt
+CASHPR;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 07);gemeldetes Quartal;0,023;0,016;Cash productivity
+CFP_IA;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 04);gemeldetes Quartal;0,007;0,225;Industry-adjusted cash flow to price
+CHATOIA;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 04);gemeldetes Quartal;0,02;0,264;Industry-adjusted change in asset turnover
+CHEMPIA;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 04);gemeldetes Quartal;0,032;-0,04;Industry-adjusted change in employees
+CHPMIA;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 04);gemeldetes Quartal;0,017;0,644;Industry-adjusted change in profit margin
+CONVIND;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 04);gemeldetes Quartal;0,0;0,0;Convertible debt indicator
+DEPR;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 07);gemeldetes Quartal;0,027;0,002;Depreciation over PP&E
+DIVI;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 08);gemeldetes Quartal;0,0;-0,013;Dividend initiation
+DIVO;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 08);gemeldetes Quartal;0,0;0,014;Dividend omission
+GRCAPX;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 07);gemeldetes Quartal;0,244;-0,012;Growth in capital expenditures
+HERF;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 04);gemeldetes Quartal;0,0;0,001;Industry sales concentration
+MVE_IA;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 04);gemeldetes Quartal;0,007;0,007;Industry-adjusted size
+ORGCAP;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 04);gemeldetes Quartal;0,011;0,008;Organizational capital
+PCHCAPX_IA;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 04);gemeldetes Quartal;0,134;0,006;Industry-adjusted change in capital expenditures
+PCHCURRAT;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 04);gemeldetes Quartal;0,192;-0,022;Change in current ratio
+PCHDEPR;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 04);gemeldetes Quartal;0,159;-0,073;Change in depreciation
+PCHQUICK;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 04);gemeldetes Quartal;0,191;0,017;Change in quick ratio
+PCHSALEINV;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 04);gemeldetes Quartal;0,063;0,212;Change in sales to inventory
+PCTACC;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 07);gemeldetes Quartal;0,264;0,044;Percent accruals
+RD;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 07);gemeldetes Quartal;0,655;0,01;R&D indicator
+REALESTATE;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 04);gemeldetes Quartal;0,0;0,006;Real estate holdings
+ROAVOL;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 04);gemeldetes Quartal;0,098;-0,001;Earnings volatility
+ROIC;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 04);gemeldetes Quartal;0,003;0,207;Return on invested capital
+SALECASH;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 04);gemeldetes Quartal;0,021;0,001;Sales to cash
+SALEINV;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 04);gemeldetes Quartal;0,002;0,023;Sales to inventory
+SALEREC;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 04);gemeldetes Quartal;0,002;0,021;Sales to receivables
+SECURED;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 04);gemeldetes Quartal;0,117;-0,006;Secured debt
+SECUREDIND;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 04);gemeldetes Quartal;0,0;-0,002;Secured debt indicator
+STDACC;Kontrolle;bleibt (verzögert);"aus dem gemeldeten Quartal berechnet; Skript 13 setzt den Wert des Vorquartals ein";;Compustat (Skript 08);gemeldetes Quartal;0,088;-0,008;Accrual volatility
+AGE;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,0;0,006;Years since first Compustat coverage
+AGR;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,005;-0,105;Asset growth
+BASPREAD;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,017;-0,015;Bid-ask spread
+CASH;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,002;0,004;Cash holdings
+CFP;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,018;-0,042;Cash flow to price
+CHCSHO;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,0;-0,004;Change in shares outstanding
+CHINV;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,021;-0,091;Change in inventory
+CHMOM;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,0;0,068;Change in six-month momentum
+CHTX;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,01;-0,1;Change in tax expense
+CINVEST;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,181;-0,048;Corporate investment
+CURRAT;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,129;-0,016;Current ratio
+DECR;Kontrolle;bleibt;vor der Ankündigung bekannt;;Compustat (Skript 04);vor der Ankündigung;0,008;-0,122;Earnings decrease from t-2 to t-1
+DY;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,0;0,002;Dividend yield
+EARET;Kontrolle;bleibt;"Reaktion am Ankündigungstag; bleibt wie bei H&S";;CRSP (Skript 04);Ankündigungstag;0,0;0,135;Abnormal return on days t-1 to t
+EGR;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,036;-0,167;Growth in common shareholder equity
+EP;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,001;-0,233;Earnings to price
+EXPRISK;Kontrolle;bleibt;vor der Ankündigung bekannt;;CRSP (Skript 04);vor der Ankündigung;0,0;-0,02;Explained variance of the market model, 200 days to t-30
+GMA;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,003;-0,044;Gross profitability
+GRLTNOA;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,132;-0,075;Growth in long-term net operating assets
+HIRE;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,098;-0,077;Employee growth
+IDIOVOL;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 07);Monatsende vor der Ankündigung;0,04;-0,024;Idiosyncratic return volatility
+INVEST;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,141;-0,091;Capital expenditures and inventory
+LGR;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,006;-0,002;Growth in liabilities
+MAXRET;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,04;-0,01;Maximum daily return
+MOM12M;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,0;0,121;Twelve-month momentum
+MOM1M;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,0;0,058;One-month momentum
+MOM36M;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,107;-0,059;36-month momentum
+MS;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,17;-0,126;Financial statement score
+NINCR;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,108;-0,245;Number of earnings increases
+OPERPROF;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,183;-0,12;Operating profitability
+PCHGM_PCHSALE;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,08;-0,128;Change in gross margin minus change in sales
+PCHSALE_PCHRECT;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,068;-0,065;Change in sales minus change in receivables
+PCHSALE_PCHXSGA;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,186;-0,12;Change in sales minus change in SG&A
+PCHSALE_PPCHINVT;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,229;-0,018;Change in sales minus change in inventory
+QUICK;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,127;-0,011;Quick ratio
+RD_MVE;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,493;0,014;R&D to market capitalization
+RD_SALE;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,501;0,028;R&D to sales
+RETVOL;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,04;-0,027;Return volatility
+ROAQ;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,005;-0,056;Return on assets
+ROEQ;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,028;-0,058;Return on equity
+RSUP;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,072;0,103;Revenue surprise
+SGR;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,021;-0,104;Sales growth
+SIN;Kontrolle;bleibt;vor der Ankündigung bekannt;;Compustat (Skript 04);statisch;0,0;-0,001;Sin stocks
+SP;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,003;-0,033;Sales to price
+STDCF;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,167;0,002;Cash flow volatility
+STD_DOLVOL;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,009;0,008;Volatility of dollar trading volume
+STD_TURN;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,009;0,0;Volatility of share turnover
+TANG;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,141;0,005;Debt capacity over firm tangibility
+TB;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,217;0,051;Tax income to book income
+ZEROTRADE;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,009;0,025;Zero-trading days, 21 days
+assets;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,001;-0,003;Total assets
+at_me;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,001;-0,021;Assets to market equity
+beta_21d;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,04;-0,003;Market beta, 21 days
+book_equity;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,022;-0,007;Book equity
+cash_me;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,002;-0,014;Cash to market equity
+debt_me;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,002;-0,004;Debt to market equity
+eps_lag1;Kontrolle;bleibt;vor der Ankündigung bekannt;;Compustat (Skript 04);vor der Ankündigung;0,005;-0,025;EPS of the preceding quarter
+eps_lag2;Kontrolle;bleibt;vor der Ankündigung bekannt;;Compustat (Skript 04);vor der Ankündigung;0,005;-0,088;EPS two quarters earlier
+eps_lag4;Kontrolle;bleibt;vor der Ankündigung bekannt;;Compustat (Skript 04);vor der Ankündigung;0,0;-0,265;EPS four quarterly records earlier
+est_n;Kontrolle;bleibt;vor der Ankündigung bekannt;;CRSP (Skript 04);vor der Ankündigung;0,0;0,001;Number of returns in the market-model estimation window
+ff49;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,006;-0,007;Fama-French 49 industry
+ibq_lag1;Kontrolle;bleibt;vor der Ankündigung bekannt;;Compustat (Skript 04);vor der Ankündigung;0,001;-0,02;Income before extraordinary items, preceding quarter
+net_income;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,001;-0,129;Net income
+niq_at_chg1;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,02;0,069;Change in quarterly return on assets
+niq_be_chg1;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,054;0,073;Change in quarterly return on equity
+prccq;Kontrolle;bleibt;vor der Ankündigung bekannt;;Compustat (Skript 04);vor der Ankündigung;0,0;0,014;Share price at fiscal quarter end
+price_lag1;Kontrolle;bleibt;vor der Ankündigung bekannt;;Compustat (Skript 04);vor der Ankündigung;0,0;-0,019;Share price at the end of the preceding quarter
+ret_6_1;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,0;0,145;Return from month t-6 to t-1
+rvol_252d;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,02;0,0;Return volatility, 252 days
+sales;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,003;-0,01;Sales
+year;Kontrolle;bleibt;vor der Ankündigung bekannt;;Compustat (Skript 04);statisch;0,0;-0,002;Calendar year of the announcement
+zero_trades_126d;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,009;0,033;Zero-trading days, 126 days
+zero_trades_252d;Kontrolle;bleibt;vor der Ankündigung bekannt;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,01;0,035;Zero-trading days, 252 days
+INDMOM;Kontrolle;entfällt;im Panel leer;;Compustat (Skript 04);gemeldetes Quartal;1,0;;Industry momentum
+PRICEDELAY;Kontrolle;entfällt;im Panel leer;;Compustat (Skript 04);gemeldetes Quartal;1,0;;Price delay
+common;Kontrolle;entfällt;im Panel konstant;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,0;;GFD filter flag
+exch_main;Kontrolle;entfällt;im Panel konstant;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,0;;GFD filter flag
+excntry;Kontrolle;entfällt;im Panel konstant;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,0;;GFD filter flag
+obs_main;Kontrolle;entfällt;im Panel konstant;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,0;;GFD filter flag
+primary_sec;Kontrolle;entfällt;im Panel konstant;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,0;;GFD filter flag
+LEV;H&S-Variable;nur Surprise-Zeilen und Forests;"Treatment in Tab. 5.1; beim SUE-Effekt Kontrolle wie bei H&S; Bilanz des gemeldeten Quartals, wird verzögert";;Compustat (Skript 04);gemeldetes Quartal;0,011;-0,006;Long-term debt plus debt in current liabilities over total assets
+LOSS;H&S-Variable;nur Surprise-Zeilen und Forests;"Treatment in Tab. 5.1; beim SUE-Effekt Kontrolle wie bei H&S";;Compustat (Skript 04);vor der Ankündigung;0,001;0,022;Loss in the preceding quarter
+NRANK;H&S-Variable;nur Surprise-Zeilen und Forests;"Treatment in Tab. 5.1; beim SUE-Effekt Kontrolle wie bei H&S";;Compustat (Skript 04);Ankündigungstag;0,0;0,008;Decile of the number of firms announcing on the same day
+PASTRET;H&S-Variable;nur Surprise-Zeilen und Forests;"Treatment in Tab. 5.1; beim SUE-Effekt Kontrolle wie bei H&S";;CRSP (Skript 04);vor der Ankündigung;0,0;0,152;Raw return from t-230 to t-30
+PRICE;H&S-Variable;nur Surprise-Zeilen und Forests;"Treatment in Tab. 5.1; beim SUE-Effekt Kontrolle wie bei H&S";;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,0;0,014;Share price, ranked
+REPLAG;H&S-Variable;nur Surprise-Zeilen und Forests;"Treatment in Tab. 5.1; beim SUE-Effekt Kontrolle wie bei H&S";;Compustat (Skript 04);Ankündigungstag;0,0;-0,023;Reporting lag in days
+RUNUP;H&S-Variable;nur Surprise-Zeilen und Forests;"Treatment in Tab. 5.1; beim SUE-Effekt Kontrolle wie bei H&S";;CRSP (Skript 04);vor der Ankündigung;0,0;0,095;Abnormal return from t-30 to t-1
+SAMEFIS;H&S-Variable;nur Surprise-Zeilen und Forests;"Treatment in Tab. 5.1; beim SUE-Effekt Kontrolle wie bei H&S";;Compustat (Skript 04);Ankündigungstag;0,0;0,002;Announcement in the same fiscal year as the preceding one
+ARBRISK;Merkmal V;nur Surprise-Zeilen und Forests;im Forest als X und damit in beiden Nuisance-Modellen;;CRSP (Skript 04);vor der Ankündigung;0,0;0,002;Residual variance of the market model, 200 days to t-30
+BETA;Merkmal V;nur Surprise-Zeilen und Forests;im Forest als X und damit in beiden Nuisance-Modellen;;CRSP (Skript 06);vor der Ankündigung;0,003;-0,009;Market beta, weekly returns, three years
+BM;Merkmal V;nur Surprise-Zeilen und Forests;im Forest als X und damit in beiden Nuisance-Modellen;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,022;-0,038;Book-to-market equity
+DOLVOL;Merkmal V;nur Surprise-Zeilen und Forests;im Forest als X und damit in beiden Nuisance-Modellen;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,009;-0,012;Dollar trading volume, 126-day average
+ILLIQ;Merkmal V;nur Surprise-Zeilen und Forests;im Forest als X und damit in beiden Nuisance-Modellen;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,024;0,011;Amihud illiquidity, 126 days
+SIZE;Merkmal V;nur Surprise-Zeilen und Forests;im Forest als X und damit in beiden Nuisance-Modellen;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,0;0,008;Log market equity
+TURNOVER;Merkmal V;nur Surprise-Zeilen und Forests;im Forest als X und damit in beiden Nuisance-Modellen;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,009;-0,028;Share turnover, 126-day average
+VOL;Merkmal V;nur Surprise-Zeilen und Forests;im Forest als X und damit in beiden Nuisance-Modellen;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,008;-0,01;Trading volume
+EAR;Surprise-Maß (Treatment);nie Kontrolle;;;CRSP (Skript 11);Ankündigungstag;0,011;0,169;Earnings announcement return (Brandt et al., 2008)
+EAR_decile;Surprise-Maß (Treatment);nie Kontrolle;;;CRSP (Skript 11);Ankündigungstag;0,011;0,17;Within-quarter decile of EAR
+SUE;Surprise-Maß (Treatment);nie Kontrolle;;;Compustat (Skript 04);gemeldetes Quartal;0,0;0,752;Price-scaled unexpected earnings
+SUE_BT;Surprise-Maß (Treatment);nie Kontrolle;;;Compustat (Skript 10);gemeldetes Quartal;0,109;;Bernard-Thomas standardized unexpected earnings
+SUE_BT_decile;Surprise-Maß (Treatment);nie Kontrolle;;;Compustat (Skript 10);gemeldetes Quartal;0,109;0,978;Within-quarter decile of SUE_BT
+SUE_SD;Surprise-Maß (Treatment);nie Kontrolle;;;Compustat (Skript 04);gemeldetes Quartal;0,083;0,805;Volatility-scaled unexpected earnings
+SUE_decile;Surprise-Maß (Treatment);nie Kontrolle;;;Compustat (Skript 05);gemeldetes Quartal;0,0;0,735;Within-quarter decile of SUE
+CAR_2_10;Outcome;nie Kontrolle;;;CRSP (Skript 04);nach der Ankündigung;0,0;0,028;Cumulative abnormal return, days +2 to +10
+CAR_2_30;Outcome;nie Kontrolle;;;CRSP (Skript 04);nach der Ankündigung;0,0;0,038;Cumulative abnormal return, days +2 to +30
+CAR_2_61;Outcome;nie Kontrolle;;;CRSP (Skript 04);nach der Ankündigung;0,0;0,045;Cumulative abnormal return, days +2 to +61
+CAR_2_90;Outcome;nie Kontrolle;;;CRSP (Skript 04);nach der Ankündigung;0,0;0,041;Cumulative abnormal return, days +2 to +90
+datadate;Identifikator;nie Kontrolle;;;Compustat (Skript 04);gemeldetes Quartal;0,0;;Fiscal quarter end
+datafqtr;Identifikator;nie Kontrolle;;;Compustat (Skript 04);gemeldetes Quartal;0,0;;Fiscal year and quarter
+eom;Identifikator;nie Kontrolle;;;Global Factor Data (Skript 01);Monatsende vor der Ankündigung;0,0;;Month end of the matched Global Factor Data record
+fqtr;Identifikator;nie Kontrolle;;;Compustat (Skript 04);gemeldetes Quartal;0,0;-0,001;Fiscal quarter
+fyearq;Identifikator;nie Kontrolle;;;Compustat (Skript 04);gemeldetes Quartal;0,0;-0,002;Fiscal year
+gvkey;Identifikator;nie Kontrolle;;;Compustat (Skript 04);gemeldetes Quartal;0,0;;Compustat company identifier
+permno;Identifikator;nie Kontrolle;;;CRSP (Skript 04);vor der Ankündigung;0,0;-0,007;CRSP permanent security identifier
+rdq;Identifikator;nie Kontrolle;;;CRSP (Skript 04);vor der Ankündigung;0,0;;Earnings announcement date
